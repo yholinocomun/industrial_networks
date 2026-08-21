@@ -1,358 +1,316 @@
-# Siemens --- Arquitectura de control industrial
+# Rockwell Automation --- Arquitectura de control industrial
 
 ## Laboratorio L1: Reconocimiento de componentes
 
 ## 1. Introducción
 
-Este documento presenta el reconocimiento de los componentes Siemens
-instalados en el tablero del laboratorio de Redes Industriales.
+Este documento presenta el reconocimiento de los componentes Rockwell
+Automation instalados en el tablero del laboratorio de Redes
+Industriales.
 
-El objetivo es identificar la arquitectura de automatización:
+La arquitectura Rockwell observada está compuesta principalmente por:
 
--   Controladores PLC SIMATIC.
--   Unidad Terminal Remota (RTU).
+-   PLC ControlLogix.
+-   PLC CompactLogix.
+-   PLC Micro800.
+-   Módulos de comunicación.
 -   Módulos de entradas y salidas.
--   Sistemas HMI.
--   Variadores de frecuencia.
--   Redes industriales asociadas.
-
-La identificación se realiza siguiendo la estructura:
-
-``` text
-Power Supply
-      |
-Processor / CPU
-      |
-Communication Module
-      |
-Input Modules
-      |
-Output Modules
-```
+-   Fuentes de alimentación.
+-   Redes industriales Ethernet/IP, HART y PROFIBUS.
 
 ------------------------------------------------------------------------
 
-# 2. Arquitectura general Siemens
+# 2. Arquitectura general Rockwell
 
-La arquitectura industrial Siemens observada en el laboratorio sigue el
-siguiente esquema:
+La estructura de control industrial se puede representar como:
 
 ``` text
-Sensores y actuadores
+Sensores / Actuadores
           |
           |
-      ET200SP
-          |
-       PROFINET
+Módulos de entrada y salida
           |
           |
-       PLC S7-1500
+PLC Rockwell
           |
           |
-   HMI / Variador / SCADA
+EtherNet/IP
+          |
+          |
+HMI / Variadores / Sistemas superiores
 ```
 
-El PLC ejecuta la lógica de control, mientras que las RTU permiten
-distribuir las señales de entrada y salida cerca del proceso.
+El PLC recibe señales de sensores mediante módulos de entrada, ejecuta
+el programa de control y envía órdenes mediante módulos de salida hacia
+los actuadores.
 
 ------------------------------------------------------------------------
 
-# 3. Controlador Siemens SIMATIC S7-1500
+# 3. PLC Allen-Bradley ControlLogix
 
-![Siemens S7-1500](../evidencias/fotos/S7-1500.jpeg)
+![ControlLogix](../evidencias/fotos/ControlLogix.jpeg)
 
 ## 3.1 Descripción
 
-El SIMATIC S7-1500 corresponde a la gama alta de controladores Siemens.
+El ControlLogix pertenece a la familia de PLC de gama alta de Rockwell
+Automation.
 
 Características:
 
--   Arquitectura modular.
 -   Alta capacidad de procesamiento.
+-   Arquitectura modular.
+-   Expansión mediante tarjetas.
 -   Alta capacidad de comunicación.
--   Expansión mediante módulos.
--   Aplicaciones industriales complejas.
+-   Uso en procesos industriales complejos.
 
-En el laboratorio se identifica:
+Es utilizado en aplicaciones como:
 
-**CPU 1516-3 PN/DP**
+-   Minería.
+-   Plantas industriales.
+-   Procesos continuos.
+-   Sistemas distribuidos de automatización.
 
 ------------------------------------------------------------------------
 
-## 3.2 Identificación de módulos
+## 3.2 Identificación del equipo
+
+Modelo observado:
+
+**ControlLogix 5573**
+
+------------------------------------------------------------------------
+
+## 3.3 Módulos identificados
 
   Elemento               Identificación
-  ---------------------- ----------------------------------
-  Power Supply           6EP1333-4BA00
-  Processor              SIMATIC S7-1500 CPU 1516-3 PN/DP
-  Communication Module   PROFINET + PROFIBUS DP integrado
-  Input Modules          DI 32x24VDC
-  Output Modules         DQ 32x24VDC/0.5A
+  ---------------------- -------------------------------------
+  Power Supply           Fuente de alimentación ControlLogix
+  Processor              Logix5573
+  Communication Module   EtherNet/IP
+  Communication Module   PROFIBUS
+  Communication Module   HART
+  Input Modules          Analog Input HART
+  Output Modules         Analog Output HART
 
 ------------------------------------------------------------------------
 
-## 3.3 Clasificación
+## 3.4 Clasificación
 
   Característica   Clasificación
-  ---------------- -----------------
-  Fabricante       Siemens
-  Familia          SIMATIC S7-1500
+  ---------------- ---------------------
+  Fabricante       Rockwell Automation
+  Familia          ControlLogix
   Gama             Alta
   Arquitectura     Modular
 
 ------------------------------------------------------------------------
 
-# 4. Controlador Siemens SIMATIC S7-300
+# 4. PLC Allen-Bradley CompactLogix
 
-![Siemens S7-300](../evidencias/fotos/S7-300.jpeg)
+![CompactLogix](../evidencias/fotos/compact_logix.jpg)
 
 ## 4.1 Descripción
 
-El SIMATIC S7-300 es una familia de PLC modular utilizada ampliamente en
-aplicaciones industriales.
+CompactLogix es un controlador de gama media de Rockwell Automation.
 
-Actualmente es una familia antigua y descontinuada por Siemens.
+Características:
 
-En su época fue un controlador de gama media, pero comparado con los
-equipos actuales posee menor capacidad de procesamiento.
+-   Arquitectura modular compacta.
+-   Menor tamaño que ControlLogix.
+-   Capacidad de comunicación Ethernet/IP.
+-   Aplicaciones industriales medianas.
+
+Es una alternativa cuando no se requiere la capacidad completa de un
+ControlLogix.
 
 ------------------------------------------------------------------------
 
-## 4.2 Identificación del equipo
+## 4.2 Identificación
 
 Modelo observado:
 
-**CPU 314C-2 PN/DP**
+**CompactLogix L3ER**
 
 ------------------------------------------------------------------------
 
-## 4.3 Identificación de módulos
+## 4.3 Módulos identificados
 
-  Elemento               Identificación
-  ---------------------- ------------------------
-  Power Supply           PS307 5A DC24V
-  Processor              CPU 314C-2 PN/DP
-  Communication Module   PROFINET / PROFIBUS DP
-  Input Modules          DI digitales
-  Output Modules         DO digitales
+  Elemento        Identificación
+  --------------- -----------------------
+  Processor       CompactLogix L3ER
+  Communication   EtherNet/IP
+  Input Module    Digital Input 24 VDC
+  Output Module   Digital Output 24 VDC
+  Power Supply    Fuente 24 VDC
 
 ------------------------------------------------------------------------
 
 ## 4.4 Clasificación
 
   Característica   Clasificación
-  ---------------- --------------------------------
-  Fabricante       Siemens
-  Familia          SIMATIC S7-300
-  Gama actual      Baja (por comparación moderna)
-  Arquitectura     Modular
+  ---------------- ---------------------
+  Fabricante       Rockwell Automation
+  Familia          CompactLogix
+  Gama             Media
+  Arquitectura     Modular compacta
 
 ------------------------------------------------------------------------
 
-# 5. Controlador Siemens SIMATIC S7-1200
+# 5. PLC Allen-Bradley Micro800
 
-![Siemens S7-1200](../evidencias/fotos/S7-1200.jpeg)
+![Micro800](../evidencias/fotos/Micro800.jpeg)
 
 ## 5.1 Descripción
 
-El SIMATIC S7-1200 es un PLC compacto orientado a aplicaciones pequeñas
-y medianas.
+La familia Micro800 corresponde a PLC compactos de gama baja.
 
 Características:
 
--   Arquitectura compacta.
--   Menor costo.
+-   Bajo costo.
+-   Estructura compacta.
 -   Entradas y salidas integradas.
--   Comunicación Ethernet/PROFINET.
+-   Aplicaciones pequeñas.
 
-Modelo observado:
-
-**CPU 1215C DC/DC/DC**
+Está orientado a máquinas pequeñas y automatización básica.
 
 ------------------------------------------------------------------------
 
-## 5.2 Identificación de módulos
+## 5.2 Identificación
 
-  Elemento               Identificación
-  ---------------------- -------------------------------
-  Power Supply           24 VDC integrada
-  Processor              CPU 1215C DC/DC/DC
-  Communication Module   Ethernet / PROFINET integrado
-  Input Modules          DI integradas
-  Output Modules         DO integradas
+Familia observada:
+
+**Micro800**
 
 ------------------------------------------------------------------------
 
-## 5.3 Módulo adicional observado
+## 5.3 Características principales
 
-Se identifica:
-
-**CM 1243-2 AS-i Master**
-
-Función:
-
-Permite comunicación con dispositivos AS-Interface.
+  Elemento         Identificación
+  ---------------- ---------------------
+  Processor        Micro800
+  Comunicación     Ethernet industrial
+  Input Modules    Entradas digitales
+  Output Modules   Salidas digitales
+  Power Supply     24 VDC
 
 ------------------------------------------------------------------------
 
 ## 5.4 Clasificación
 
   Característica   Clasificación
-  ---------------- -----------------
-  Fabricante       Siemens
-  Familia          SIMATIC S7-1200
-  Gama             Baja actual
+  ---------------- ---------------------
+  Fabricante       Rockwell Automation
+  Familia          Micro800
+  Gama             Baja
   Arquitectura     Compacta
 
 ------------------------------------------------------------------------
 
-# 6. Unidad Terminal Remota Siemens ET200SP
+# 6. Comparación de PLC Rockwell
 
-![Siemens ET200SP](../evidencias/fotos/ET200.jpeg)
+  -----------------------------------------------------------------------
+  Familia           Gama              Arquitectura      Aplicación
+  ----------------- ----------------- ----------------- -----------------
+  ControlLogix      Alta              Modular           Procesos
+                                                        industriales
+                                                        complejos
 
-## 6.1 Descripción
+  CompactLogix      Media             Modular compacta  Máquinas y
+                                                        procesos medianos
 
-El ET200SP es una RTU (Remote Terminal Unit).
-
-Su función es:
-
--   Concentrar señales de sensores y actuadores.
--   Ampliar las entradas y salidas del PLC.
--   Comunicar información hacia el controlador principal.
-
-El ET200SP no ejecuta la lógica principal como un PLC.
-
-------------------------------------------------------------------------
-
-## 6.2 Arquitectura
-
-``` text
-Sensores
-    |
-    |
- ET200SP
-    |
- PROFINET
-    |
-    |
- PLC S7-1500
-```
+  Micro800          Baja              Compacta          Aplicaciones
+                                                        pequeñas
+  -----------------------------------------------------------------------
 
 ------------------------------------------------------------------------
 
-## 6.3 Identificación de módulos
+# 7. Redes industriales Rockwell
 
-  Elemento               Identificación
-  ---------------------- --------------------------------------------
-  Power Supply           24 VDC
-  Processor              No posee procesador principal
-  Communication Module   IM155-6PN HF
-  Input Modules          DI 8x24VDC/0.5A HF + AI 2xU/I 2-/4-wire HS
-  Output Modules         DQ 8x24VDC/0.5A HF + AQ 2xU/I HS
+## EtherNet/IP
 
-------------------------------------------------------------------------
+Es la principal red industrial utilizada por Rockwell.
 
-# 7. Variador de frecuencia Siemens
-
-## SINAMICS G120
-
-El variador de frecuencia permite controlar motores eléctricos
-trifásicos.
-
-Funciones:
-
--   Control de velocidad.
--   Control de arranque y parada.
--   Comunicación con PLC.
-
-Arquitectura:
-
-``` text
-PLC Siemens
-      |
-      |
-PROFINET / Ethernet industrial
-      |
-      |
-SINAMICS G120
-      |
-      |
-Motor trifásico
-```
-
-------------------------------------------------------------------------
-
-# 8. Interfaces HMI Siemens
-
-## TP1500
-
-Panel HMI de mayor tamaño.
-
-Funciones:
-
--   Supervisión del proceso.
--   Visualización de variables.
--   Interacción operador-máquina.
-
-------------------------------------------------------------------------
-
-## KTP700
-
-Panel HMI compacto.
-
-Funciones:
-
--   Operación local.
--   Visualización básica.
-
-------------------------------------------------------------------------
-
-# 9. Switches industriales Siemens
-
-## SCALANCE
-
-Familia de switches industriales Siemens.
-
-Función:
-
-Interconectar dispositivos Ethernet industriales.
-
-Equipos conectados:
+Permite comunicación entre:
 
 -   PLC.
 -   HMI.
 -   Variadores.
+-   Módulos remotos.
 
 ------------------------------------------------------------------------
 
-# 10. Comparación de familias Siemens
+## PROFIBUS
 
-  Función                 Modelo Siemens
-  ----------------------- ----------------
-  PLC gama alta           S7-1500
-  PLC modular histórico   S7-300
-  PLC compacto            S7-1200
-  RTU                     ET200SP
-  Variador                SINAMICS G120
-  HMI grande              TP1500
-  HMI pequeño             KTP700
-  Switch industrial       SCALANCE
+Permite comunicación con dispositivos industriales compatibles.
+
+En el laboratorio se observa un módulo de comunicación PROFIBUS
+instalado en ControlLogix.
 
 ------------------------------------------------------------------------
 
-# 11. Conclusiones
+## HART
 
-Los equipos Siemens del laboratorio representan una arquitectura
-industrial completa.
+Utilizado principalmente para instrumentación industrial.
 
-Los principales elementos son:
+Permite comunicación con dispositivos como:
 
--   S7-1500 como controlador principal.
--   ET200SP como sistema remoto de entradas y salidas.
--   S7-300 y S7-1200 como familias adicionales de PLC.
--   SINAMICS G120 para control de motores.
--   HMI para interacción operador-máquina.
--   SCALANCE para comunicación Ethernet industrial.
+-   Sensores inteligentes.
+-   Transmisores industriales.
 
-La arquitectura permite integrar sensores, actuadores, controladores y
-sistemas de supervisión dentro de una red industrial.
+------------------------------------------------------------------------
+
+# 8. Fuentes de alimentación
+
+Las fuentes convierten la alimentación eléctrica de entrada a 24 VDC
+utilizada por:
+
+-   PLC.
+-   Módulos.
+-   Sensores.
+-   Actuadores.
+
+Ejemplos observados:
+
+-   PSU ControlLogix.
+-   Fuente Allen-Bradley 24 VDC.
+
+------------------------------------------------------------------------
+
+# 9. Arquitectura final Rockwell
+
+``` text
+Sensor
+  |
+  |
+Módulo de entrada
+  |
+  |
+ControlLogix / CompactLogix / Micro800
+  |
+  |
+Módulo de salida
+  |
+  |
+Actuador
+
+Comunicación:
+EtherNet/IP
+HART
+PROFIBUS
+```
+
+------------------------------------------------------------------------
+
+# 10. Conclusiones
+
+Los equipos Rockwell del laboratorio representan diferentes niveles de
+automatización:
+
+-   ControlLogix representa la solución de mayor capacidad y expansión.
+-   CompactLogix representa una solución intermedia con buena capacidad
+    industrial.
+-   Micro800 representa una solución económica para máquinas pequeñas.
+
+La arquitectura modular permite adaptar el controlador según los
+requerimientos del proceso, agregando módulos de comunicación, entradas
+y salidas según la aplicación.
