@@ -1,0 +1,109 @@
+[
+  {
+    "id": "pdf_01",
+    "path": "/home/yholi/r_industrial/industrial_networks/01_teoria/semana_01/slides/Sem1_Fundamentos de comunicaciones industriales.pdf",
+    "pages": 26,
+    "chars": 10996,
+    "hash": "ecb1422d772a838567671cf6854de39546066967845b605624b3f59cfd1af604"
+  },
+  {
+    "id": "pdf_02",
+    "path": "/home/yholi/r_industrial/industrial_networks/01_teoria/semana_01/slides/Sem2_Interfaces_de_comunicación_industrial.pdf",
+    "pages": 67,
+    "chars": 41729,
+    "hash": "266f81dd03991f600a9a50a068d863ccfb71ee4ebddd48048563922c13e077ff"
+  },
+  {
+    "id": "pdf_03",
+    "path": "/home/yholi/r_industrial/industrial_networks/01_teoria/semana_01/slides/Sem3_Topologías de red y modelo CIM.pdf",
+    "pages": 31,
+    "chars": 11370,
+    "hash": "2d19d9a8169f812d51b8277f98d46f229224c76e89eb001e43fa5dc01366a6b3"
+  },
+  {
+    "id": "pdf_04",
+    "path": "/home/yholi/r_industrial/industrial_networks/01_teoria/semana_01/slides/Sem4_Protocolos de comunicación y el modelo OSI.pdf",
+    "pages": 21,
+    "chars": 10965,
+    "hash": "666e42978edb84f09465484e130eb5668cb4206487566fefc079324caf9c15bf"
+  },
+  {
+    "duplicate": "pdf_02",
+    "path": "/home/yholi/r_industrial/industrial_networks/01_teoria/semana_02/Sem2_Interfaces_de_comunicación_industrial.pdf"
+  },
+  {
+    "duplicate": "pdf_03",
+    "path": "/home/yholi/r_industrial/industrial_networks/01_teoria/semana_03/Sem3_Topologías de red y modelo CIM.pdf"
+  },
+  {
+    "duplicate": "pdf_04",
+    "path": "/home/yholi/r_industrial/industrial_networks/01_teoria/semana_04/Sem4_Protocolos de comunicación y el modelo OSI.pdf"
+  },
+  {
+    "id": "pdf_05",
+    "path": "/home/yholi/r_industrial/industrial_networks/01_teoria/semana_04/slides/Sem5_Modbus RTU.pdf",
+    "pages": 42,
+    "chars": 21809,
+    "hash": "a8079ce40034ecf3192e68443b1fcf447760063976f645f34a93bdaa9329bdc5"
+  },
+  {
+    "duplicate": "pdf_05",
+    "path": "/home/yholi/r_industrial/industrial_networks/01_teoria/semana_05/slides/Sem5_Modbus RTU.pdf"
+  },
+  {
+    "id": "pdf_06",
+    "path": "/home/yholi/r_industrial/industrial_networks/01_teoria/semana_06/slides/Sem6_Buses de campo - Profibus.pdf",
+    "pages": 48,
+    "chars": 30053,
+    "hash": "b67ebe0c0a1c1f8fbe7a1fd2d88c177758a2c821dfc3ca7dd3b6fc79e77f65bd"
+  },
+  {
+    "id": "pdf_07",
+    "path": "/home/yholi/r_industrial/industrial_networks/01_teoria/semana_07/slides/Sem7_Buses de campo - Foundation Fieldbus H1.pdf",
+    "pages": 19,
+    "chars": 7091,
+    "hash": "819a6eb7a8044ecccd844165a62937aae12dcd7f59dc1fc338e5a2d47ff645d8"
+  },
+  {
+    "id": "pdf_08",
+    "path": "/home/yholi/r_industrial/industrial_networks/01_teoria/semana_07/slides/Sem7_Buses de campo - Protocolo AS-i.pdf",
+    "pages": 29,
+    "chars": 37068,
+    "hash": "a91464db6234694646568bbdccc5f90855dc84a64030458bb1ff35390e96043f"
+  },
+  {
+    "id": "pdf_09",
+    "path": "/home/yholi/r_industrial/industrial_networks/03_estudio/parcial/EL4301 - Examen parcial - 2026-1.pdf",
+    "pages": 4,
+    "chars": 8105,
+    "hash": "1cd3b7229786d860ad19e73c8629af5ba01bdc70592ac32709c7a7957eb3c33a"
+  },
+  {
+    "id": "pdf_10",
+    "path": "/home/yholi/r_industrial/industrial_networks/03_estudio/parcial/Preguntas Asi.pdf",
+    "pages": 7,
+    "chars": 3857,
+    "hash": "3408ea0d99dd3d0c2390edbb0b0ec09499344e86b386a5fc47548df9cd0d744d"
+  },
+  {
+    "id": "pdf_11",
+    "path": "/home/yholi/r_industrial/industrial_networks/03_estudio/parcial/Preguntas Profibus.pdf",
+    "pages": 9,
+    "chars": 3425,
+    "hash": "dfd1958a6b7b68224b10d41ab6dc33d5ebe54b519a6121b64a1514a91f43096a"
+  },
+  {
+    "id": "pdf_12",
+    "path": "/home/yholi/r_industrial/industrial_networks/03_estudio/parcial/Sesion 3.pdf",
+    "pages": 25,
+    "chars": 4420,
+    "hash": "52a4f61e59da28c653a9a5ceb7f2957512143ded48fcf08c6a52728ae93ec0ad"
+  },
+  {
+    "id": "pdf_13",
+    "path": "/home/yholi/r_industrial/industrial_networks/03_estudio/parcial/Sesion 4.pdf",
+    "pages": 5,
+    "chars": 2605,
+    "hash": "963f8a0ef162134ea2e8f13c29a6e644310a8d158929b4ebaed40aaa8c043251"
+  }
+]
