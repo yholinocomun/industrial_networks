@@ -931,7 +931,7 @@ $$
 
 como interpretación coherente con el cálculo final.
 
-> Cuando esté disponible la PPT/diagrama original, este punto debe volver a comprobarse.
+> Para comprobar este punto, consulta el diagrama original de la práctica.
 
 ---
 
@@ -1644,11 +1644,9 @@ Durante el caso aparecen:
 - Transcripción secuencial de Semana 2 proporcionada en el chat.
 - `SILABO_EL4301_2026-2.pdf`, sección 6.2.
 
-## PPT
+## Presentación de la semana
 
-> Este punto no queda suficientemente desarrollado en el material disponible.
-
-La PPT específica de Semana 2 aún no ha sido proporcionada/publicada.
+[Interfaces de comunicación industrial (PDF)](<../slides/Sem2_Interfaces_de_comunicación_industrial.pdf>).
 
 ## Verificación técnica complementaria
 
@@ -1660,4 +1658,4 @@ Se contrastaron únicamente los puntos ambiguos de la transcripción con documen
 - uso de `0.75 dB` como valor de referencia para una conexión óptica acoplada en determinados criterios de certificación;
 - existencia de conectividad Ethernet industrial M8/M12.
 
-> **Complemento técnico:** estas verificaciones no sustituyen la futura PPT ni la ficha exacta del proveedor utilizada por el profesor. Cuando estén disponibles, deben tener prioridad para reconstruir exactamente el ejercicio de clase.
+> Para reconstruir el ejercicio de clase, contrasta estos valores con la presentación y la ficha del proveedor que utilizó el profesor.

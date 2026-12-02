@@ -1,0 +1,1336 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="24.7.17" type="device">
+  <diagram id="p1" name="01 · ROCKWELL | Arquitectura">
+    <mxGraphModel dx="1800" dy="1250" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1250" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="v1" value="01 · ROCKWELL | Arquitectura&#10;Red Ethernet de ingeniería + FLEX I/O remoto + lazo HART FT-10 | Topología funcional propuesta sobre equipos documentados" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#18344B;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=23;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="25" width="1740" height="70" />
+        </mxCell>
+        <mxCell id="v2" value="UTEC | Redes Industriales | Arquitectura HART | 05-11-2026 | D = documentado · P = propuesto · V = verificar en equipo | Hoja 1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EDF2F6;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=14;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="1195" width="1740" height="30" />
+        </mxCell>
+        <mxCell id="v3" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#E4E9EE;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="130" width="800" height="210" />
+        </mxCell>
+        <mxCell id="v4" value="PLC-R | Allen-Bradley ControlLogix · Chasis 1756-A7 · Fuente 1756-PA75" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#CCD7E0;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="130" width="800" height="44" />
+        </mxCell>
+        <mxCell id="v5" value="Slot 0&#10;1756-L73&#10;Logix 5573&#10;CPU sin IP propia" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#425869;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=14;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="52.0" y="185" width="104.85714285714286" height="139" />
+        </mxCell>
+        <mxCell id="v6" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#21C86B;strokeColor=#18344B;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="59.0" y="298" width="14" height="17" />
+        </mxCell>
+        <mxCell id="v7" value="Slot 1&#10;1756-EN2TR&#10;192.168.1.10 [D]&#10;2 puertos RJ45" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#425869;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=14;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="162.85714285714286" y="185" width="104.85714285714286" height="139" />
+        </mxCell>
+        <mxCell id="v8" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#21C86B;strokeColor=#18344B;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="169.85714285714286" y="298" width="14" height="17" />
+        </mxCell>
+        <mxCell id="v9" value="Slot 2&#10;1756-EN2T&#10;192.168.1.31 [D/V]&#10;Ingeniería" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#425869;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=14;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="273.7142857142857" y="185" width="104.85714285714286" height="139" />
+        </mxCell>
+        <mxCell id="v10" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#21C86B;strokeColor=#18344B;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="280.7142857142857" y="298" width="14" height="17" />
+        </mxCell>
+        <mxCell id="v11" value="Slot 3&#10;MVI56-PDPMV1&#10;PROFIBUS&#10;No usado" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#7D8993;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=14;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="384.57142857142856" y="185" width="104.85714285714286" height="139" />
+        </mxCell>
+        <mxCell id="v12" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ADB6BD;strokeColor=#18344B;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="391.57142857142856" y="298" width="14" height="17" />
+        </mxCell>
+        <mxCell id="v13" value="Slot 4&#10;1756-IF8H&#10;8 AI HART&#10;CH0 activo" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#425869;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=14;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="495.42857142857144" y="185" width="104.85714285714286" height="139" />
+        </mxCell>
+        <mxCell id="v14" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#21C86B;strokeColor=#18344B;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="502.42857142857144" y="298" width="14" height="17" />
+        </mxCell>
+        <mxCell id="v15" value="Slot 5&#10;1756-OF8H&#10;8 AO HART&#10;No usado" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#7D8993;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=14;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="606.2857142857143" y="185" width="104.85714285714286" height="139" />
+        </mxCell>
+        <mxCell id="v16" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ADB6BD;strokeColor=#18344B;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="613.2857142857143" y="298" width="14" height="17" />
+        </mxCell>
+        <mxCell id="v17" value="Slot 6&#10;1756-N2&#10;Reserva&#10;Sin IP" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#7D8993;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=14;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="717.1428571428571" y="185" width="104.85714285714286" height="139" />
+        </mxCell>
+        <mxCell id="v18" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ADB6BD;strokeColor=#18344B;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="724.1428571428571" y="298" width="14" height="17" />
+        </mxCell>
+        <mxCell id="v19" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#E4E9EE;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1040" y="130" width="720" height="210" />
+        </mxCell>
+        <mxCell id="v20" value="RIO-R | FLEX I/O · Alimentación 1794-PS3 · 24 VDC" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#CCD7E0;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1040" y="130" width="720" height="44" />
+        </mxCell>
+        <mxCell id="v21" value="Adaptador&#10;1794-AENTR&#10;192.168.1.12 [D]&#10;EtherNet/IP" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#425869;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=14;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1052.0" y="185" width="168.0" height="139" />
+        </mxCell>
+        <mxCell id="v22" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#21C86B;strokeColor=#18344B;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1059.0" y="298" width="14" height="17" />
+        </mxCell>
+        <mxCell id="v23" value="Slot 0&#10;1794-IB16&#10;16 DI · TB3&#10;Sin IP propia" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#7D8993;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=14;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1226.0" y="185" width="168.0" height="139" />
+        </mxCell>
+        <mxCell id="v24" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ADB6BD;strokeColor=#18344B;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1233.0" y="298" width="14" height="17" />
+        </mxCell>
+        <mxCell id="v25" value="Slot 1&#10;1794-OB16&#10;16 DO · TB2&#10;DV10 / DV20" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#425869;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=14;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1400.0" y="185" width="168.0" height="139" />
+        </mxCell>
+        <mxCell id="v26" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#21C86B;strokeColor=#18344B;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1407.0" y="298" width="14" height="17" />
+        </mxCell>
+        <mxCell id="v27" value="Slot 2&#10;1794-IE8XOE4&#10;8 AI / 4 AO&#10;TB3G · AO0" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#425869;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=14;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1574.0" y="185" width="168.0" height="139" />
+        </mxCell>
+        <mxCell id="v28" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#21C86B;strokeColor=#18344B;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1581.0" y="298" width="14" height="17" />
+        </mxCell>
+        <mxCell id="v29" value="PC-R · Studio 5000 / RSLinx&#10;NIC: 192.168.1.100 [P]&#10;Máscara 255.255.255.0 [P]" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EAF5ED;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="410" width="300" height="105" />
+        </mxCell>
+        <mxCell id="v30" value="SW-R · CD1 · Stratix 8000&#10;1783-MS10T · 192.168.1.5 [D]&#10;Switch Ethernet administrable" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EAF5ED;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="420" y="410" width="420" height="105" />
+        </mxCell>
+        <mxCell id="e31" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#16864B;strokeWidth=3;endArrow=none;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="190" y="410" />
+            <mxPoint as="targetPoint" x="630" y="410" />
+            <Array as="points">
+              <mxPoint x="190" y="375" />
+              <mxPoint x="630" y="375" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v32" value="R-E01 · RJ45 / Cat.6 · PC ↔ SW" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontColor=#16864B;fontSize=15;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="350" y="365" width="300" height="28" />
+        </mxCell>
+        <mxCell id="e33" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#16864B;strokeWidth=3;endArrow=none;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="330" y="340" />
+            <mxPoint as="targetPoint" x="450" y="410" />
+            <Array as="points">
+              <mxPoint x="330" y="390" />
+              <mxPoint x="450" y="390" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v34" value="R-E02 · EN2T ↔ SW" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontColor=#16864B;fontSize=15;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="25" y="350" width="175" height="28" />
+        </mxCell>
+        <mxCell id="e35" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#16864B;strokeWidth=3;endArrow=none;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="220" y="340" />
+            <mxPoint as="targetPoint" x="1130" y="340" />
+            <Array as="points">
+              <mxPoint x="220" y="360" />
+              <mxPoint x="1130" y="360" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v36" value="R-E03 · EN2TR P1 ↔ AENTR P1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontColor=#16864B;fontSize=15;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="850" y="365" width="390" height="28" />
+        </mxCell>
+        <mxCell id="v37" value="Dos rutas, un controlador: PC → EN2T → backplane → L73; L73 → EN2TR → FLEX I/O.&#10;HART termina en IF8H: el transmisor no se conecta a un switch.&#10;EN2TR P2 y AENTR P2 libres. No se dibuja un anillo DLR inexistente." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F4F0FA;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="920" y="410" width="840" height="105" />
+        </mxCell>
+        <mxCell id="v38" value="CAMPO | Morado: HART · Ámbar: 4–20 mA · Azul: digital · Gris: agua" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#E5EDF3;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="550" width="810" height="34" />
+        </mxCell>
+        <mxCell id="v39" value="Entrada de agua fría&#10;Válvula manual de ingreso&#10;Abrir para la prueba" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EAF1F7;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="615" width="250" height="105" />
+        </mxCell>
+        <mxCell id="v40" value="DV-10 · ON/OFF&#10;Normalmente abierta&#10;DO0 = 0 → abierta" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EAF1F7;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="360" y="615" width="220" height="105" />
+        </mxCell>
+        <mxCell id="v41" value="FV-10 · Moduladora&#10;Mando 4–20 mA&#10;0–100 % apertura" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFF5E4;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="650" y="615" width="220" height="105" />
+        </mxCell>
+        <mxCell id="v42" value="FT-10&#10;Endress+Hauser&#10;HART · 0–40 L/min&#10;Modelo exacto: V" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F3E9F9;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;ellipse;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="940" y="605" width="210" height="125" />
+        </mxCell>
+        <mxCell id="v43" value="T-10&#10;Tanque de proceso&#10;Llenado por FT-10" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EAF1F7;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1230" y="605" width="240" height="125" />
+        </mxCell>
+        <mxCell id="e44" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#526878;strokeWidth=3;endArrow=block;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="290" y="667" />
+            <mxPoint as="targetPoint" x="360" y="667" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e45" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#526878;strokeWidth=3;endArrow=block;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="580" y="667" />
+            <mxPoint as="targetPoint" x="650" y="667" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e46" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#526878;strokeWidth=3;endArrow=block;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="870" y="667" />
+            <mxPoint as="targetPoint" x="940" y="667" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e47" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#526878;strokeWidth=3;endArrow=block;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1150" y="667" />
+            <mxPoint as="targetPoint" x="1230" y="667" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e48" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#9136B5;strokeWidth=3;endArrow=none;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="580" y="340" />
+            <mxPoint as="targetPoint" x="1045" y="605" />
+            <Array as="points">
+              <mxPoint x="580" y="350" />
+              <mxPoint x="885" y="350" />
+              <mxPoint x="885" y="595" />
+              <mxPoint x="1045" y="595" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v49" value="R-H01 · IF8H CH0 ↔ FT-10" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontColor=#9136B5;fontSize=15;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="900" y="558" width="340" height="28" />
+        </mxCell>
+        <mxCell id="e50" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#C67C12;strokeWidth=3;endArrow=none;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1670" y="340" />
+            <mxPoint as="targetPoint" x="760" y="720" />
+            <Array as="points">
+              <mxPoint x="1790" y="340" />
+              <mxPoint x="1790" y="755" />
+              <mxPoint x="760" y="755" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v51" value="R-A01 · FLEX AO0 → FV-10" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontColor=#C67C12;fontSize=15;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="790" y="748" width="450" height="28" />
+        </mxCell>
+        <mxCell id="e52" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#2779BD;strokeWidth=3;endArrow=none;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1490" y="340" />
+            <mxPoint as="targetPoint" x="470" y="720" />
+            <Array as="points">
+              <mxPoint x="1778" y="340" />
+              <mxPoint x="1778" y="795" />
+              <mxPoint x="470" y="795" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v53" value="R-D01 · FLEX DO0 → DV-10" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontColor=#2779BD;fontSize=15;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="700" y="790" width="420" height="28" />
+        </mxCell>
+        <mxCell id="v54" value="DV-20 · ON/OFF&#10;DO1 = 1 → cerrada&#10;Evita llenar T-20" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EAF1F7;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="360" y="875" width="220" height="100" />
+        </mxCell>
+        <mxCell id="v55" value="T-20&#10;Tanque secundario&#10;Rama aislada en HART" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EAF1F7;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="650" y="875" width="220" height="100" />
+        </mxCell>
+        <mxCell id="e56" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#526878;strokeWidth=3;endArrow=block;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="320" y="667" />
+            <mxPoint as="targetPoint" x="360" y="925" />
+            <Array as="points">
+              <mxPoint x="320" y="925" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e57" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#526878;strokeWidth=3;endArrow=block;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="580" y="925" />
+            <mxPoint as="targetPoint" x="650" y="925" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e58" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#2779BD;strokeWidth=3;endArrow=none;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1510" y="340" />
+            <mxPoint as="targetPoint" x="470" y="875" />
+            <Array as="points">
+              <mxPoint x="1765" y="340" />
+              <mxPoint x="1765" y="835" />
+              <mxPoint x="470" y="835" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v59" value="R-D02 · FLEX DO1 → DV-20" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontColor=#2779BD;fontSize=15;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="720" y="833" width="400" height="28" />
+        </mxCell>
+        <mxCell id="v60" value="Válvula manual&#10;Salida de T-10&#10;→ Desagüe" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EAF1F7;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1550" y="620" width="200" height="95" />
+        </mxCell>
+        <mxCell id="e61" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#526878;strokeWidth=3;endArrow=block;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1470" y="667" />
+            <mxPoint as="targetPoint" x="1550" y="667" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v62" value="Datos leídos del FT-10&#10;PV: caudal instantáneo · SV: totalizado&#10;Local:4:I.Ch0Data / Local:4:I.HART.Ch0PV / Ch0SV&#10;TV y FV: consultar asignación del instrumento; no son temperaturas por defecto." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F3E9F9;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="960" y="870" width="800" height="110" />
+        </mxCell>
+        <mxCell id="v63" value="ALIMENTACIÓN Y SERVICIOS&#10;24 VDC / 0 V a transmisor, válvulas y FLEX I/O; PE al gabinete y masas.&#10;FT-10: alimentación independiente de su par de señal.&#10;Borneras banana y polaridad: detalle en hoja 03." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FCEEEF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="1025" width="830" height="130" />
+        </mxCell>
+        <mxCell id="v64" value="ALCANCE&#10;Trazado HART según L6, pp. 4–12. La foto usa AO de ControlLogix; aquí se adopta AO0 de FLEX I/O indicado en L6.&#10;El resto del banco se inventaría en hoja 06; no se incorpora como si participara del lazo." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFF5E4;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="910" y="1025" width="850" height="130" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p2" name="02 · SIEMENS | Arquitectura">
+    <mxGraphModel dx="1800" dy="1250" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1250" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="v1" value="02 · SIEMENS | Arquitectura&#10;S7-1500 → PROFINET IO → ET200SP → HART FT-11/FIT11 | Conectores de red representados al estilo de la vista TIA Portal" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#18344B;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=23;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="25" width="1740" height="70" />
+        </mxCell>
+        <mxCell id="v2" value="UTEC | Redes Industriales | Arquitectura HART | 05-11-2026 | D = documentado · P = propuesto · V = verificar en equipo | Hoja 2" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EDF2F6;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=14;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="1195" width="1740" height="30" />
+        </mxCell>
+        <mxCell id="v3" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#E4E9EE;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="130" width="570" height="210" />
+        </mxCell>
+        <mxCell id="v4" value="PLC_1 · SIMATIC S7-1500" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#CCD7E0;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="130" width="570" height="44" />
+        </mxCell>
+        <mxCell id="v5" value="Slot 1&#10;CPU 1516-3 PN/DP&#10;6ES7516-3AN01-0AB0&#10;X1: 192.168.1.1 [D]" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#425869;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=14;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="52.0" y="185" width="176.0" height="139" />
+        </mxCell>
+        <mxCell id="v6" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#21C86B;strokeColor=#18344B;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="59.0" y="298" width="14" height="17" />
+        </mxCell>
+        <mxCell id="v7" value="Slot 2&#10;DI 32x24VDC HF&#10;6ES7521-1BL00-0AB0&#10;Sin IP propia" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#7D8993;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=14;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="234.0" y="185" width="176.0" height="139" />
+        </mxCell>
+        <mxCell id="v8" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ADB6BD;strokeColor=#18344B;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="241.0" y="298" width="14" height="17" />
+        </mxCell>
+        <mxCell id="v9" value="Slot 3&#10;DQ 32x24VDC HF&#10;6ES7522-1BL01-0AB0&#10;Según L6; ver hoja 07" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#7D8993;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=14;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="416.0" y="185" width="176.0" height="139" />
+        </mxCell>
+        <mxCell id="v10" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ADB6BD;strokeColor=#18344B;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="423.0" y="298" width="14" height="17" />
+        </mxCell>
+        <mxCell id="v11" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#E4E9EE;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="690" y="130" width="1070" height="210" />
+        </mxCell>
+        <mxCell id="v12" value="io-device_1 · ET200SP · IM 155-6 PN HF · 6ES7155-6AU00-0CN0 · IP 192.168.1.2 [P]" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#CCD7E0;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="690" y="130" width="1070" height="44" />
+        </mxCell>
+        <mxCell id="v13" value="IM · 0&#10;PN HF&#10;RJ45 P1/P2&#10;BusAdapter: V" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#425869;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=14;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="702.0" y="185" width="124.75" height="139" />
+        </mxCell>
+        <mxCell id="v14" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#21C86B;strokeColor=#18344B;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="709.0" y="298" width="14" height="17" />
+        </mxCell>
+        <mxCell id="v15" value="1 / 2&#10;2 × DI 8&#10;6ES7131-&#10;6BF00-0CA0" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#425869;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=14;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="832.75" y="185" width="124.75" height="139" />
+        </mxCell>
+        <mxCell id="v16" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#21C86B;strokeColor=#18344B;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="839.75" y="298" width="14" height="17" />
+        </mxCell>
+        <mxCell id="v17" value="3 / 4&#10;2 × DQ 8&#10;6ES7132-&#10;6BF00-0CA0" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#425869;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=14;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="963.5" y="185" width="124.75" height="139" />
+        </mxCell>
+        <mxCell id="v18" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#21C86B;strokeColor=#18344B;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="970.5" y="298" width="14" height="17" />
+        </mxCell>
+        <mxCell id="v19" value="5&#10;AI 4 HART&#10;6ES7134-&#10;6TD00-0CA1&#10;CH2 → FT-11" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#425869;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=14;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1094.25" y="185" width="124.75" height="139" />
+        </mxCell>
+        <mxCell id="v20" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#21C86B;strokeColor=#18344B;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1101.25" y="298" width="14" height="17" />
+        </mxCell>
+        <mxCell id="v21" value="6&#10;AI 4 HART&#10;6ES7134-&#10;6TD00-0CA1&#10;Reserva" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#7D8993;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=14;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1225.0" y="185" width="124.75" height="139" />
+        </mxCell>
+        <mxCell id="v22" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#ADB6BD;strokeColor=#18344B;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1232.0" y="298" width="14" height="17" />
+        </mxCell>
+        <mxCell id="v23" value="7&#10;AQ 2 U/I HS&#10;6ES7135-&#10;6HB00-0DA1&#10;CH1 → VFD" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#425869;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=14;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1355.75" y="185" width="124.75" height="139" />
+        </mxCell>
+        <mxCell id="v24" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#21C86B;strokeColor=#18344B;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1362.75" y="298" width="14" height="17" />
+        </mxCell>
+        <mxCell id="v25" value="8&#10;AQ 2 U/I HS&#10;6ES7135-&#10;6HB00-0DA1&#10;CH0 → EV12" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#425869;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=14;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1486.5" y="185" width="124.75" height="139" />
+        </mxCell>
+        <mxCell id="v26" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#21C86B;strokeColor=#18344B;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1493.5" y="298" width="14" height="17" />
+        </mxCell>
+        <mxCell id="v27" value="9&#10;Módulo&#10;servidor&#10;Referencia: V" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#425869;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=14;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1617.25" y="185" width="124.75" height="139" />
+        </mxCell>
+        <mxCell id="v28" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#21C86B;strokeColor=#18344B;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1624.25" y="298" width="14" height="17" />
+        </mxCell>
+        <mxCell id="e29" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#16864B;strokeWidth=3;endArrow=none;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="130" y="340" />
+            <mxPoint as="targetPoint" x="1650" y="390" />
+            <Array as="points">
+              <mxPoint x="130" y="390" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e30" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#16864B;strokeWidth=3;endArrow=none;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="760" y="340" />
+            <mxPoint as="targetPoint" x="760" y="390" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v31" value="PN/IE_1 · PROFINET / Ethernet" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontColor=#16864B;fontSize=15;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="800" y="350" width="320" height="28" />
+        </mxCell>
+        <mxCell id="v32" value="SW4 · SCALANCE X208/2&#10;6GK5208-0BA10-2AA3 · IP 192.168.1.4 [P]&#10;Topología física estrella; puertos P1 / P2 / P3" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EAF5ED;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="445" width="480" height="95" />
+        </mxCell>
+        <mxCell id="e33" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#16864B;strokeWidth=3;endArrow=none;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="280" y="390" />
+            <mxPoint as="targetPoint" x="280" y="445" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v34" value="PC-S · TIA Portal&#10;NIC: 192.168.1.101 [P]&#10;Máscara 255.255.255.0 [P]" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EAF5ED;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="650" y="445" width="450" height="95" />
+        </mxCell>
+        <mxCell id="e35" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#16864B;strokeWidth=3;endArrow=none;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="875" y="445" />
+            <mxPoint as="targetPoint" x="875" y="390" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v36" value="PLC_2 · S7-1200 CPU 1215C [opcional]&#10;6ES7215-1AG40-0XB0 · IP 192.168.1.3 [P]&#10;Se muestra por referencia a tu imagen; no controla HART." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F2F4;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1230" y="445" width="530" height="95" />
+        </mxCell>
+        <mxCell id="e37" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#16864B;strokeWidth=3;endArrow=none;dashed=1;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1495" y="445" />
+            <mxPoint as="targetPoint" x="1495" y="390" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v38" value="RECIRCULACIÓN | T20 → P20 → EV12 → FT11 → T10 → EV30 → T20" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#E5EDF3;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="570" width="1060" height="34" />
+        </mxCell>
+        <mxCell id="v39" value="T-20 · Tanque&#10;LSL20 / LL20: nivel bajo&#10;LSH20 / HL20: nivel alto&#10;Llenar antes de arrancar" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EAF1F7;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="50" y="650" width="240" height="130" />
+        </mxCell>
+        <mxCell id="v40" value="P-20 · Bomba&#10;VFD20 · SINAMICS G120&#10;Control DI0 + AI1&#10;MLFB completo: V" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EAF1F7;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="390" y="650" width="230" height="130" />
+        </mxCell>
+        <mxCell id="v41" value="EV12 · Moduladora&#10;4–20 mA / 0–100 %&#10;ET200 AO2&#10;Marca / modelo: V" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFF5E4;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="720" y="650" width="220" height="130" />
+        </mxCell>
+        <mxCell id="v42" value="FT-11 = FIT11&#10;SITRANS F M MAG6000&#10;HART · 0–80 L/min&#10;MLFB / sensor: V" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F3E9F9;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;ellipse;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1040" y="645" width="220" height="140" />
+        </mxCell>
+        <mxCell id="v43" value="T-10&#10;Tanque de proceso&#10;Retorno por gravedad" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EAF1F7;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1380" y="650" width="240" height="130" />
+        </mxCell>
+        <mxCell id="e44" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#526878;strokeWidth=3;endArrow=block;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="290" y="715" />
+            <mxPoint as="targetPoint" x="390" y="715" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e45" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#526878;strokeWidth=3;endArrow=block;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="620" y="715" />
+            <mxPoint as="targetPoint" x="720" y="715" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e46" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#526878;strokeWidth=3;endArrow=block;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="940" y="715" />
+            <mxPoint as="targetPoint" x="1040" y="715" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e47" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#526878;strokeWidth=3;endArrow=block;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1260" y="715" />
+            <mxPoint as="targetPoint" x="1380" y="715" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v48" value="EV30 · Retorno abierto&#10;24 VDC a activación&#10;EV20 cerrada / sin mando" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EAF1F7;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="720" y="900" width="230" height="95" />
+        </mxCell>
+        <mxCell id="e49" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#526878;strokeWidth=3;endArrow=block;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1500" y="780" />
+            <mxPoint as="targetPoint" x="950" y="950" />
+            <Array as="points">
+              <mxPoint x="1500" y="950" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e50" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#526878;strokeWidth=3;endArrow=block;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="720" y="950" />
+            <mxPoint as="targetPoint" x="170" y="780" />
+            <Array as="points">
+              <mxPoint x="170" y="950" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e51" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#9136B5;strokeWidth=3;endArrow=none;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1165" y="340" />
+            <mxPoint as="targetPoint" x="1150" y="645" />
+            <Array as="points">
+              <mxPoint x="1165" y="605" />
+              <mxPoint x="1150" y="605" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v52" value="S-H01 · Slot 5 / CH2 · AI2 del panel" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontColor=#9136B5;fontSize=15;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1190" y="598" width="490" height="28" />
+        </mxCell>
+        <mxCell id="e53" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#C67C12;strokeWidth=3;endArrow=none;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1560" y="340" />
+            <mxPoint as="targetPoint" x="830" y="780" />
+            <Array as="points">
+              <mxPoint x="1780" y="340" />
+              <mxPoint x="1780" y="825" />
+              <mxPoint x="830" y="825" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v54" value="S-A02 · AO2 → EV12" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontColor=#C67C12;fontSize=15;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="980" y="814" width="400" height="28" />
+        </mxCell>
+        <mxCell id="e55" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#C67C12;strokeWidth=3;endArrow=none;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1430" y="340" />
+            <mxPoint as="targetPoint" x="505" y="780" />
+            <Array as="points">
+              <mxPoint x="1770" y="340" />
+              <mxPoint x="1770" y="865" />
+              <mxPoint x="505" y="865" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v56" value="S-A01 · AO1 → G120 AI1+/AI1−" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontColor=#C67C12;fontSize=15;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="980" y="852" width="420" height="28" />
+        </mxCell>
+        <mxCell id="v57" value="MANDOS Y PROTECCIONES · detalle hoja 04&#10;ET200 Q0.1 → G120 DI0; DI1 COM → GND.&#10;LSL20 → ET200 I0.0 → permiso de marcha.&#10;G120: Ethernet no usado en esta prueba; IP actual pendiente si su CU dispone de PN." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EAF1F7;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="1030" width="820" height="130" />
+        </mxCell>
+        <mxCell id="v58" value="CRITERIO DE DISEÑO&#10;Se adopta CH2 según tablas L6 pp. 16–17; texto y capturas también muestran CH0.&#10;La foto del panel parece usar AI0: comprobar cable físico, canal configurado y mapeo HART antes de energizar.&#10;La ruta de proceso se toma del P&amp;ID Siemens, no del P&amp;ID Rockwell repetido en L6." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFF5E4;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="900" y="1030" width="860" height="130" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p3" name="03 · ROCKWELL | Conexiones y variables">
+    <mxGraphModel dx="1800" dy="1250" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1250" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="v1" value="03 · ROCKWELL | Conexiones y variables&#10;Lista de cables funcionales · Los códigos R-xxx son identificadores de este dibujo, no etiquetas originales del tablero" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#18344B;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=23;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="25" width="1740" height="70" />
+        </mxCell>
+        <mxCell id="v2" value="UTEC | Redes Industriales | Arquitectura HART | 05-11-2026 | D = documentado · P = propuesto · V = verificar en equipo | Hoja 3" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EDF2F6;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=14;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="1195" width="1740" height="30" />
+        </mxCell>
+        <mxCell id="v3" value="LAZO FT-10 | Señal y alimentación independientes · sin dirección IP en el instrumento" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#E5EDF3;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=18;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="120" width="1740" height="34" />
+        </mxCell>
+        <mxCell id="v4" value="FT-10 · Endress+Hauser&#10;26 (+) / 27 (−): salida HART&#10;1 (L+) / 2 (L−): 24 VDC&#10;24 / 25: pulso, no usado&#10;Modelo / serie exactos: V" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F3E9F9;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="50" y="185" width="340" height="150" />
+        </mxCell>
+        <mxCell id="v5" value="Panel · SEÑALES DE CAMPO&#10;FT10 (+) / FT10 (−)&#10;Bananas de señal&#10;FT1/I+ y FT1/I−&#10;Plano Rockwell: hoja 12 → hoja 50" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F3E9F9;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="620" y="185" width="400" height="150" />
+        </mxCell>
+        <mxCell id="v6" value="Panel · CONTROL LOGIX&#10;IN0+ / IN0− → 1756-IF8H, slot 4, CH0&#10;RTB 1756-TBCH&#10;Bornes internos: verificar continuidad&#10;Rango 4–20 mA; Enable HART activo" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F3E9F9;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1250" y="185" width="500" height="150" />
+        </mxCell>
+        <mxCell id="e7" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#9136B5;strokeWidth=3;endArrow=none;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="390" y="240" />
+            <mxPoint as="targetPoint" x="620" y="240" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v8" value="R-H01a · 26 → +" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontColor=#9136B5;fontSize=15;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="405" y="203" width="200" height="28" />
+        </mxCell>
+        <mxCell id="e9" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#9136B5;strokeWidth=3;endArrow=none;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="390" y="295" />
+            <mxPoint as="targetPoint" x="620" y="295" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v10" value="R-H01b · 27 → −" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontColor=#9136B5;fontSize=15;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="405" y="267" width="200" height="28" />
+        </mxCell>
+        <mxCell id="e11" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#9136B5;strokeWidth=3;endArrow=none;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1020" y="240" />
+            <mxPoint as="targetPoint" x="1250" y="240" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v12" value="R-H01c · + → IN0+" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontColor=#9136B5;fontSize=15;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1030" y="203" width="210" height="28" />
+        </mxCell>
+        <mxCell id="e13" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#9136B5;strokeWidth=3;endArrow=none;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1020" y="295" />
+            <mxPoint as="targetPoint" x="1250" y="295" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v14" value="R-H01d · − → IN0−" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontColor=#9136B5;fontSize=15;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1030" y="267" width="210" height="28" />
+        </mxCell>
+        <mxCell id="v15" value="Fuente y distribución existente&#10;24 VDC protegido / 0 V / PE&#10;No insertar 24 V en la salida activa." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FCEEEF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="50" y="385" width="340" height="85" />
+        </mxCell>
+        <mxCell id="e16" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#C13D44;strokeWidth=3;endArrow=none;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="220" y="385" />
+            <mxPoint as="targetPoint" x="220" y="335" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v17" value="R-P01 · +24 → FT-10/1; 0 V → FT-10/2; PE → carcasa" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontColor=#C13D44;fontSize=15;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="405" y="390" width="640" height="55" />
+        </mxCell>
+        <mxCell id="v18" value="HART punto a punto: polling address 0 [P/V].&#10;Mismo par: corriente analógica + FSK bidireccional.&#10;No añadir una resistencia de 250 Ω por rutina: verificar la carga total y la entrada IF8H instalada." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFF5E4;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1090" y="370" width="660" height="110" />
+        </mxCell>
+        <mxCell id="v19" value="Cable" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#18344B;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="520" width="155" height="40" />
+        </mxCell>
+        <mxCell id="v20" value="Origen" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#18344B;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="195" y="520" width="410" height="40" />
+        </mxCell>
+        <mxCell id="v21" value="Destino / terminal" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#18344B;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="605" y="520" width="450" height="40" />
+        </mxCell>
+        <mxCell id="v22" value="Señal" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#18344B;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1055" y="520" width="340" height="40" />
+        </mxCell>
+        <mxCell id="v23" value="Función" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#18344B;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1395" y="520" width="365" height="40" />
+        </mxCell>
+        <mxCell id="v24" value="R-A01" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="560" width="155" height="80" />
+        </mxCell>
+        <mxCell id="v25" value="FLEX slot 2 · AO0&#10;1794-IE8XOE4" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="195" y="560" width="410" height="80" />
+        </mxCell>
+        <mxCell id="v26" value="Panel I8 (+) / C8 (−) → FV10 (+/−)&#10;Campo: FV10/15 (+), /16 (−)" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="605" y="560" width="450" height="80" />
+        </mxCell>
+        <mxCell id="v27" value="4–20 mA; par de señal" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1055" y="560" width="340" height="80" />
+        </mxCell>
+        <mxCell id="v28" value="Apertura 0–100 %&#10;0–30840 cuentas según L6" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1395" y="560" width="365" height="80" />
+        </mxCell>
+        <mxCell id="v29" value="R-D01" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="640" width="155" height="80" />
+        </mxCell>
+        <mxCell id="v30" value="FLEX slot 1 · DO0&#10;1794-OB16" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="195" y="640" width="410" height="80" />
+        </mxCell>
+        <mxCell id="v31" value="Panel Out0 → DV10 ACTIVACIÓN&#10;Común 0 V según circuito instalado" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="605" y="640" width="450" height="80" />
+        </mxCell>
+        <mxCell id="v32" value="24 VDC digital" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1055" y="640" width="340" height="80" />
+        </mxCell>
+        <mxCell id="v33" value="0 = abrir; 1 = cerrar&#10;DV10 normalmente abierta" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1395" y="640" width="365" height="80" />
+        </mxCell>
+        <mxCell id="v34" value="R-D02" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="720" width="155" height="80" />
+        </mxCell>
+        <mxCell id="v35" value="FLEX slot 1 · DO1&#10;1794-OB16" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="195" y="720" width="410" height="80" />
+        </mxCell>
+        <mxCell id="v36" value="Panel Out1 → DV20 ACTIVACIÓN&#10;Común 0 V según circuito instalado" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="605" y="720" width="450" height="80" />
+        </mxCell>
+        <mxCell id="v37" value="24 VDC digital" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1055" y="720" width="340" height="80" />
+        </mxCell>
+        <mxCell id="v38" value="1 = cerrar durante HART&#10;DV20 normalmente abierta" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1395" y="720" width="365" height="80" />
+        </mxCell>
+        <mxCell id="v39" value="R-P02" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="800" width="155" height="80" />
+        </mxCell>
+        <mxCell id="v40" value="Distribución 24 VDC / 0 V" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="195" y="800" width="410" height="80" />
+        </mxCell>
+        <mxCell id="v41" value="FV10: 19 (+), 20 (−)&#10;FLEX: adaptador y bases terminales" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="605" y="800" width="450" height="80" />
+        </mxCell>
+        <mxCell id="v42" value="Alimentación separada" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1055" y="800" width="340" height="80" />
+        </mxCell>
+        <mxCell id="v43" value="Fusibles y PE existentes&#10;No confundir potencia y señal" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1395" y="800" width="365" height="80" />
+        </mxCell>
+        <mxCell id="v44" value="Tag Studio 5000" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#18344B;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="925" width="570" height="40" />
+        </mxCell>
+        <mxCell id="v45" value="Significado" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#18344B;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="610" y="925" width="470" height="40" />
+        </mxCell>
+        <mxCell id="v46" value="Configuración / unidades" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#18344B;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1080" y="925" width="680" height="40" />
+        </mxCell>
+        <mxCell id="v47" value="Local:4:I.Ch0Data" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="965" width="570" height="65" />
+        </mxCell>
+        <mxCell id="v48" value="Caudal analógico FT-10" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="610" y="965" width="470" height="65" />
+        </mxCell>
+        <mxCell id="v49" value="4–20 mA = 0–40 L/min" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1080" y="965" width="680" height="65" />
+        </mxCell>
+        <mxCell id="v50" value="Local:4:I.HART.Ch0PV / Ch0SV" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="1030" width="570" height="65" />
+        </mxCell>
+        <mxCell id="v51" value="Caudal instantáneo / totalizado" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="610" y="1030" width="470" height="65" />
+        </mxCell>
+        <mxCell id="v52" value="Input Data: Analog and HART PV; comprobar unidades del instrumento" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1080" y="1030" width="680" height="65" />
+        </mxCell>
+        <mxCell id="v53" value="FLEXIO:2:O.Ch0OutputData" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="1095" width="570" height="65" />
+        </mxCell>
+        <mxCell id="v54" value="Mando de FV-10" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="610" y="1095" width="470" height="65" />
+        </mxCell>
+        <mxCell id="v55" value="FV10_Salida × 30840 / 100; limitar a 0–100 %" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1080" y="1095" width="680" height="65" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p4" name="04 · SIEMENS | Conexiones y variables">
+    <mxGraphModel dx="1800" dy="1250" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1250" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="v1" value="04 · SIEMENS | Conexiones y variables&#10;FT-11 / FIT11 · Cableado de señal activa hacia AI HART · Canales adoptados según tablas de la guía L6" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#18344B;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=23;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="25" width="1740" height="70" />
+        </mxCell>
+        <mxCell id="v2" value="UTEC | Redes Industriales | Arquitectura HART | 05-11-2026 | D = documentado · P = propuesto · V = verificar en equipo | Hoja 4" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EDF2F6;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=14;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="1195" width="1740" height="30" />
+        </mxCell>
+        <mxCell id="v3" value="FT-11 = FIT11 · MAG6000&#10;31 (+) / 32 (−): salida de corriente&#10;1 (+) / 2 (−): alimentación&#10;C1:9 / C1:10: señal&#10;C1:7 / C1:8: alimentación" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F3E9F9;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="130" width="400" height="160" />
+        </mxCell>
+        <mxCell id="v4" value="Panel SEÑALES DE CAMPO&#10;FIT11 (+) / FIT11 (−)&#10;FIT11/S+ / FIT11/S−&#10;Planos: PDF p. 16, 49 y 57&#10;No usar bornes PROFIBUS 61/62." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F3E9F9;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="670" y="130" width="400" height="160" />
+        </mxCell>
+        <mxCell id="v5" value="ET200SP · Slot 5 · CH2&#10;AI 4xI 2-wire HART&#10;6ES7134-6TD00-0CA1&#10;Panel AI2: verificar que llega a H2+/H2−&#10;para salida activa a 4 hilos" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F3E9F9;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1300" y="130" width="450" height="160" />
+        </mxCell>
+        <mxCell id="e6" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#9136B5;strokeWidth=3;endArrow=none;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="440" y="180" />
+            <mxPoint as="targetPoint" x="670" y="180" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v7" value="S-H01+ · 31 → +" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontColor=#9136B5;fontSize=15;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="450" y="145" width="210" height="28" />
+        </mxCell>
+        <mxCell id="e8" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#9136B5;strokeWidth=3;endArrow=none;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="440" y="245" />
+            <mxPoint as="targetPoint" x="670" y="245" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v9" value="S-H01− · 32 → −" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontColor=#9136B5;fontSize=15;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="450" y="210" width="210" height="28" />
+        </mxCell>
+        <mxCell id="e10" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#9136B5;strokeWidth=3;endArrow=none;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1070" y="180" />
+            <mxPoint as="targetPoint" x="1300" y="180" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v11" value="AI2+ → H2+ [V]" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontColor=#9136B5;fontSize=15;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1080" y="145" width="210" height="28" />
+        </mxCell>
+        <mxCell id="e12" value="" style="edgeStyle=none;rounded=0;html=0;strokeColor=#9136B5;strokeWidth=3;endArrow=none;dashed=0;" edge="1" parent="1">
+          <mxGeometry as="geometry" relative="1">
+            <mxPoint as="sourcePoint" x="1070" y="245" />
+            <mxPoint as="targetPoint" x="1300" y="245" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v13" value="AI2− → H2− [V]" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#FFFFFF;fontColor=#9136B5;fontSize=15;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1080" y="210" width="210" height="28" />
+        </mxCell>
+        <mxCell id="v14" value="PUNTO TÉCNICO A VERIFICAR: el plano del MAG6000 muestra salida activa, y el módulo se denomina “2-wire”. El manual Siemens admite conexión a 4 hilos no aislada por Hn+/Hn−. Confirmar esta adaptación en las bananas AI2; no conectar una salida activa a UVn como si fuera un transmisor pasivo. El hardware MAG6000 debe tener la opción HART indicada por L6." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFF5E4;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=18;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="325" width="1710" height="90" />
+        </mxCell>
+        <mxCell id="v15" value="Cable" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#18344B;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="450" width="150" height="40" />
+        </mxCell>
+        <mxCell id="v16" value="Origen" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#18344B;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="190" y="450" width="370" height="40" />
+        </mxCell>
+        <mxCell id="v17" value="Destino / bornes" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#18344B;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="560" y="450" width="500" height="40" />
+        </mxCell>
+        <mxCell id="v18" value="Señal" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#18344B;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1060" y="450" width="350" height="40" />
+        </mxCell>
+        <mxCell id="v19" value="Asignación" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#18344B;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1410" y="450" width="350" height="40" />
+        </mxCell>
+        <mxCell id="v20" value="S-A01" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="490" width="150" height="76" />
+        </mxCell>
+        <mxCell id="v21" value="ET200 AO1&#10;Slot 7, CH1 [criterio]" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="190" y="490" width="370" height="76" />
+        </mxCell>
+        <mxCell id="v22" value="Panel variador: AI1+ / AI1−&#10;G120 control analógico" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="560" y="490" width="500" height="76" />
+        </mxCell>
+        <mxCell id="v23" value="4–20 mA&#10;0–100 % velocidad" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1060" y="490" width="350" height="76" />
+        </mxCell>
+        <mxCell id="v24" value="AQ 2xU/I HS&#10;6ES7135-6HB00-0DA1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1410" y="490" width="350" height="76" />
+        </mxCell>
+        <mxCell id="v25" value="S-D01" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="566" width="150" height="76" />
+        </mxCell>
+        <mxCell id="v26" value="ET200 Q0.1&#10;Primer DQ, CH1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="190" y="566" width="370" height="76" />
+        </mxCell>
+        <mxCell id="v27" value="G120: DI0&#10;DI1 COM → GND" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="560" y="566" width="500" height="76" />
+        </mxCell>
+        <mxCell id="v28" value="24 VDC&#10;Marcha / habilitación" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1060" y="566" width="350" height="76" />
+        </mxCell>
+        <mxCell id="v29" value="No sustituye protecciones&#10;ni funciones de seguridad" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1410" y="566" width="350" height="76" />
+        </mxCell>
+        <mxCell id="v30" value="S-D02" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="642" width="150" height="76" />
+        </mxCell>
+        <mxCell id="v31" value="Panel LSL20&#10;Switch nivel bajo" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="190" y="642" width="370" height="76" />
+        </mxCell>
+        <mxCell id="v32" value="ET200 I0.0&#10;Primer DI, CH0" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="560" y="642" width="500" height="76" />
+        </mxCell>
+        <mxCell id="v33" value="Entrada digital 24 VDC" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1060" y="642" width="350" height="76" />
+        </mxCell>
+        <mxCell id="v34" value="Permiso de marcha con agua&#10;Verificar polaridad real" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1410" y="642" width="350" height="76" />
+        </mxCell>
+        <mxCell id="v35" value="S-A02" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="718" width="150" height="76" />
+        </mxCell>
+        <mxCell id="v36" value="ET200 AO2&#10;Slot 8, CH0 [criterio]" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="190" y="718" width="370" height="76" />
+        </mxCell>
+        <mxCell id="v37" value="EV12 (+/−) → C2:15 / C2:16&#10;Actuador: 16 (+), 15 (−), según plano" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="560" y="718" width="500" height="76" />
+        </mxCell>
+        <mxCell id="v38" value="4–20 mA&#10;0–100 % apertura" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1060" y="718" width="350" height="76" />
+        </mxCell>
+        <mxCell id="v39" value="No copiar polaridad FV10&#10;Verificar placa del actuador" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1410" y="718" width="350" height="76" />
+        </mxCell>
+        <mxCell id="v40" value="S-P01/02" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="794" width="150" height="76" />
+        </mxCell>
+        <mxCell id="v41" value="24 VDC protegido / 0 V" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="190" y="794" width="370" height="76" />
+        </mxCell>
+        <mxCell id="v42" value="FIT11: C1:7→1; C1:8→2&#10;EV12: C2:13→19; C2:14→20" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="560" y="794" width="500" height="76" />
+        </mxCell>
+        <mxCell id="v43" value="Alimentación&#10;PE a masas" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1060" y="794" width="350" height="76" />
+        </mxCell>
+        <mxCell id="v44" value="ET200: L+ / M, grupo de potencial&#10;BU compatible y alimentación" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1410" y="794" width="350" height="76" />
+        </mxCell>
+        <mxCell id="v45" value="S-D03" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="870" width="150" height="76" />
+        </mxCell>
+        <mxCell id="v46" value="24 VDC directo (L6)" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="190" y="870" width="370" height="76" />
+        </mxCell>
+        <mxCell id="v47" value="EV30 ACTIVACIÓN&#10;EV20 sin mando" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="560" y="870" width="500" height="76" />
+        </mxCell>
+        <mxCell id="v48" value="Retorno abierto&#10;Llenado externo cerrado" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1060" y="870" width="350" height="76" />
+        </mxCell>
+        <mxCell id="v49" value="Retorno T10 → T20&#10;Válvula manual en paso libre" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1410" y="870" width="350" height="76" />
+        </mxCell>
+        <mxCell id="v50" value="ESCALAMIENTO Y VARIABLES&#10;AI2: 0–27648 → 0–80 L/min (rango 4–20 mA).&#10;AO1/AO2: 0–100 % → 0–27648, rango de corriente configurado.&#10;PV HART: m³/s × 60000 = L/min; SV: m³ × 1000 = L (L6 p. 22).&#10;%IW / %QW y %ID: dependen de las direcciones del proyecto TIA." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EAF1F7;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="980" width="830" height="175" />
+        </mxCell>
+        <mxCell id="v51" value="MAPEO HART Y DIAGNÓSTICO&#10;Asignar PV, SV, TV y QV/FV al CH2 del slot 5.&#10;Captura L6 p. 17: %ID42 / 47 / 52 / 57 son un ejemplo, no direcciones universales. Verificar estado/calidad junto al REAL.&#10;Conservar BaseUnit adecuada y módulo servidor. Polling address 0 [P/V].&#10;Comparar LCD, valor analógico y PV; no dar significado fijo a TV/QV." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F3E9F9;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="910" y="980" width="840" height="175" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p5" name="05 · Direccionamiento y conectores">
+    <mxGraphModel dx="1800" dy="1250" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1250" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="v1" value="05 · Direccionamiento y conectores&#10;Plan lógico verificable | No se ha escaneado la red ni leído un proyecto online; una IP de la guía no prueba la IP actual" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#18344B;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=23;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="25" width="1740" height="70" />
+        </mxCell>
+        <mxCell id="v2" value="UTEC | Redes Industriales | Arquitectura HART | 05-11-2026 | D = documentado · P = propuesto · V = verificar en equipo | Hoja 5" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EDF2F6;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=14;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="1195" width="1740" height="30" />
+        </mxCell>
+        <mxCell id="v3" value="Banco" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#18344B;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="130" width="190" height="40" />
+        </mxCell>
+        <mxCell id="v4" value="Equipo / interfaz" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#18344B;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="230" y="130" width="350" height="40" />
+        </mxCell>
+        <mxCell id="v5" value="IP utilizada en dibujo" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#18344B;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="580" y="130" width="280" height="40" />
+        </mxCell>
+        <mxCell id="v6" value="Estado" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#18344B;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="860" y="130" width="280" height="40" />
+        </mxCell>
+        <mxCell id="v7" value="Criterio y origen" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#18344B;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1140" y="130" width="620" height="40" />
+        </mxCell>
+        <mxCell id="v8" value="Rockwell" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="170" width="190" height="66" />
+        </mxCell>
+        <mxCell id="v9" value="PC-R · NIC Ethernet" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="230" y="170" width="350" height="66" />
+        </mxCell>
+        <mxCell id="v10" value="192.168.1.100" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="580" y="170" width="280" height="66" />
+        </mxCell>
+        <mxCell id="v11" value="P" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="860" y="170" width="280" height="66" />
+        </mxCell>
+        <mxCell id="v12" value="Dirección propuesta libre; verificar antes de asignar." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1140" y="170" width="620" height="66" />
+        </mxCell>
+        <mxCell id="v13" value="Rockwell" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="236" width="190" height="66" />
+        </mxCell>
+        <mxCell id="v14" value="1756-EN2TR · slot 1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="230" y="236" width="350" height="66" />
+        </mxCell>
+        <mxCell id="v15" value="192.168.1.10" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="580" y="236" width="280" height="66" />
+        </mxCell>
+        <mxCell id="v16" value="D / V" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="860" y="236" width="280" height="66" />
+        </mxCell>
+        <mxCell id="v17" value="L7 p. 9; un único IP para ambos puertos del EN2TR." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1140" y="236" width="620" height="66" />
+        </mxCell>
+        <mxCell id="v18" value="Rockwell" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="302" width="190" height="66" />
+        </mxCell>
+        <mxCell id="v19" value="1756-EN2T · slot 2" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="230" y="302" width="350" height="66" />
+        </mxCell>
+        <mxCell id="v20" value="192.168.1.31" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="580" y="302" width="280" height="66" />
+        </mxCell>
+        <mxCell id="v21" value="D / V" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="860" y="302" width="280" height="66" />
+        </mxCell>
+        <mxCell id="v22" value="L4 p. 29; otras guías usan .1 o .41 según tablero. No asumir todas a la vez." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1140" y="302" width="620" height="66" />
+        </mxCell>
+        <mxCell id="v23" value="Rockwell" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="368" width="190" height="66" />
+        </mxCell>
+        <mxCell id="v24" value="1794-AENTR · FLEX I/O" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="230" y="368" width="350" height="66" />
+        </mxCell>
+        <mxCell id="v25" value="192.168.1.12" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="580" y="368" width="280" height="66" />
+        </mxCell>
+        <mxCell id="v26" value="D / V" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="860" y="368" width="280" height="66" />
+        </mxCell>
+        <mxCell id="v27" value="Guía Ethernet y L7; una IP del adaptador, no de cada módulo." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1140" y="368" width="620" height="66" />
+        </mxCell>
+        <mxCell id="v28" value="Rockwell" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="434" width="190" height="66" />
+        </mxCell>
+        <mxCell id="v29" value="Stratix 8000 · CD1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="230" y="434" width="350" height="66" />
+        </mxCell>
+        <mxCell id="v30" value="192.168.1.5" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="580" y="434" width="280" height="66" />
+        </mxCell>
+        <mxCell id="v31" value="D / V" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="860" y="434" width="280" height="66" />
+        </mxCell>
+        <mxCell id="v32" value="Guía Ethernet, sección switch administrable." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1140" y="434" width="620" height="66" />
+        </mxCell>
+        <mxCell id="v33" value="Siemens" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="500" width="190" height="66" />
+        </mxCell>
+        <mxCell id="v34" value="CPU 1516-3 PN/DP · X1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="230" y="500" width="350" height="66" />
+        </mxCell>
+        <mxCell id="v35" value="192.168.1.1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="580" y="500" width="280" height="66" />
+        </mxCell>
+        <mxCell id="v36" value="D / V" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="860" y="500" width="280" height="66" />
+        </mxCell>
+        <mxCell id="v37" value="L4 p. 8. X1 P1/P2 comparten interfaz. X2 no utilizado; IP actual V." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1140" y="500" width="620" height="66" />
+        </mxCell>
+        <mxCell id="v38" value="Siemens" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="566" width="190" height="66" />
+        </mxCell>
+        <mxCell id="v39" value="IM 155-6 PN HF" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="230" y="566" width="350" height="66" />
+        </mxCell>
+        <mxCell id="v40" value="192.168.1.2" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="580" y="566" width="280" height="66" />
+        </mxCell>
+        <mxCell id="v41" value="P" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="860" y="566" width="280" height="66" />
+        </mxCell>
+        <mxCell id="v42" value="Propuesta; nombre PROFINET: io-device-1 [P]. Asignar en TIA y dispositivo." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1140" y="566" width="620" height="66" />
+        </mxCell>
+        <mxCell id="v43" value="Siemens" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="632" width="190" height="66" />
+        </mxCell>
+        <mxCell id="v44" value="SW4 · SCALANCE X208/2" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="230" y="632" width="350" height="66" />
+        </mxCell>
+        <mxCell id="v45" value="192.168.1.4" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="580" y="632" width="280" height="66" />
+        </mxCell>
+        <mxCell id="v46" value="P" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="860" y="632" width="280" height="66" />
+        </mxCell>
+        <mxCell id="v47" value="IP de administración propuesta; no equivale a dirección de puerto." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1140" y="632" width="620" height="66" />
+        </mxCell>
+        <mxCell id="v48" value="Siemens" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="698" width="190" height="66" />
+        </mxCell>
+        <mxCell id="v49" value="PC-S / S7-1200 opcional" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="230" y="698" width="350" height="66" />
+        </mxCell>
+        <mxCell id="v50" value="192.168.1.101 / .3" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="580" y="698" width="280" height="66" />
+        </mxCell>
+        <mxCell id="v51" value="P" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="860" y="698" width="280" height="66" />
+        </mxCell>
+        <mxCell id="v52" value="S7-1200 no necesario para HART; se representa por referencia a la foto." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1140" y="698" width="620" height="66" />
+        </mxCell>
+        <mxCell id="v53" value="MÁSCARA propuesta: 255.255.255.0 (/24) · RED: 192.168.1.0 · BROADCAST: 192.168.1.255 · GATEWAY: no requerido en red local aislada.&#10;Mantener bancos separados: ambos materiales reutilizan 192.168.1.1. Si se interconectan, verificar duplicados, subredes y VLAN antes de unirlos." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFF5E4;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=18;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="785" width="1710" height="85" />
+        </mxCell>
+        <mxCell id="v54" value="Cable / conector" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#18344B;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="905" width="250" height="40" />
+        </mxCell>
+        <mxCell id="v55" value="Extremos" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#18344B;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="290" y="905" width="680" height="40" />
+        </mxCell>
+        <mxCell id="v56" value="Detalle físico" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#18344B;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="970" y="905" width="790" height="40" />
+        </mxCell>
+        <mxCell id="v57" value="S-E01" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="945" width="250" height="55" />
+        </mxCell>
+        <mxCell id="v58" value="SW4 P1 ↔ S7-1500 X1 P1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="290" y="945" width="680" height="55" />
+        </mxCell>
+        <mxCell id="v59" value="Patch superior puerto 1 (SW4 P1) ↔ inferior 6 (S7-1500 X1P1), según rótulos de foto." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="970" y="945" width="790" height="55" />
+        </mxCell>
+        <mxCell id="v60" value="S-E02" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="1000" width="250" height="55" />
+        </mxCell>
+        <mxCell id="v61" value="SW4 P2 ↔ ET200 X1 P1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="290" y="1000" width="680" height="55" />
+        </mxCell>
+        <mxCell id="v62" value="Patch superior puerto 2 ↔ inferior 13 (ET200 X1P1). Selección propuesta; validar continuidad." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="970" y="1000" width="790" height="55" />
+        </mxCell>
+        <mxCell id="v63" value="S-E03" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="1055" width="250" height="55" />
+        </mxCell>
+        <mxCell id="v64" value="SW4 P3 ↔ PC-S RJ45" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="290" y="1055" width="680" height="55" />
+        </mxCell>
+        <mxCell id="v65" value="Cable de cobre Cat.6 con RJ45; PC directo o mediante punto de acceso validado." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="970" y="1055" width="790" height="55" />
+        </mxCell>
+        <mxCell id="v66" value="Todos los lazos HART" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="1110" width="250" height="55" />
+        </mxCell>
+        <mxCell id="v67" value="Instrumento ↔ AI HART; sin IP" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="290" y="1110" width="680" height="55" />
+        </mxCell>
+        <mxCell id="v68" value="Par de señal / bananas del panel; no RJ45. PE y pantalla según plano y manual, separados de 0 V funcional." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="970" y="1110" width="790" height="55" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p6" name="06 · Equipos del banco y alcance">
+    <mxGraphModel dx="1800" dy="1250" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1250" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="v1" value="06 · Equipos del banco y alcance&#10;Inventario complementario | Documentado no significa conectado a la práctica HART; los elementos inactivos no se agregan a la red principal" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#18344B;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=23;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="25" width="1740" height="70" />
+        </mxCell>
+        <mxCell id="v2" value="UTEC | Redes Industriales | Arquitectura HART | 05-11-2026 | D = documentado · P = propuesto · V = verificar en equipo | Hoja 6" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EDF2F6;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=14;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="1195" width="1740" height="30" />
+        </mxCell>
+        <mxCell id="v3" value="Banco / equipo" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#18344B;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="130" width="210" height="40" />
+        </mxCell>
+        <mxCell id="v4" value="Código o identificación disponible" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#18344B;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="250" y="130" width="490" height="40" />
+        </mxCell>
+        <mxCell id="v5" value="IP / interfaz" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#18344B;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="740" y="130" width="380" height="40" />
+        </mxCell>
+        <mxCell id="v6" value="Papel en esta arquitectura" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#18344B;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1120" y="130" width="640" height="40" />
+        </mxCell>
+        <mxCell id="v7" value="R · CompactLogix" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="170" width="210" height="86" />
+        </mxCell>
+        <mxCell id="v8" value="1769-L33ER; 1769-IQ16; 1769-OB16&#10;Fuente 1769-PB4; terminador 1769-ECR" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="250" y="170" width="490" height="86" />
+        </mxCell>
+        <mxCell id="v9" value="192.168.1.11 [D/V]" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="740" y="170" width="380" height="86" />
+        </mxCell>
+        <mxCell id="v10" value="No controla el lazo FT-10 de L6. Guías L1 y Ethernet." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1120" y="170" width="640" height="86" />
+        </mxCell>
+        <mxCell id="v11" value="R · Micro850" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="256" width="210" height="86" />
+        </mxCell>
+        <mxCell id="v12" value="2080-LC50-24QBB&#10;Fuente 2080-PS120-240VAC" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="250" y="256" width="490" height="86" />
+        </mxCell>
+        <mxCell id="v13" value="IP actual V; sin enlace en dibujo" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="740" y="256" width="380" height="86" />
+        </mxCell>
+        <mxCell id="v14" value="L1 identifica Micro850; rótulo frontal dice “Micro Logix”. Ver placa." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1120" y="256" width="640" height="86" />
+        </mxCell>
+        <mxCell id="v15" value="R · HMI" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="342" width="210" height="86" />
+        </mxCell>
+        <mxCell id="v16" value="PanelView Plus 7: 2711P-T10C21D8S&#10;PanelView 800: 2711R-T7T" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="250" y="342" width="490" height="86" />
+        </mxCell>
+        <mxCell id="v17" value="IP actual V; no necesaria en L6" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="740" y="342" width="380" height="86" />
+        </mxCell>
+        <mxCell id="v18" value="Monitoreo opcional; la prueba usa Quick Watch en PC." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1120" y="342" width="640" height="86" />
+        </mxCell>
+        <mxCell id="v19" value="R · VFD20" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="428" width="210" height="86" />
+        </mxCell>
+        <mxCell id="v20" value="PowerFlex 525; 25B-A2P5N104 [L1]" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="250" y="428" width="490" height="86" />
+        </mxCell>
+        <mxCell id="v21" value="192.168.1.15 [D/V]" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="740" y="428" width="380" height="86" />
+        </mxCell>
+        <mxCell id="v22" value="Fuera de ruta FT-10; pertenece a recirculación P20/FT11." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1120" y="428" width="640" height="86" />
+        </mxCell>
+        <mxCell id="v23" value="R · Red adicional" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="514" width="210" height="86" />
+        </mxCell>
+        <mxCell id="v24" value="1783-ETAP; Stratix 2000&#10;Planos: 1783-US08T; L1: 1783-US8T" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="250" y="514" width="490" height="86" />
+        </mxCell>
+        <mxCell id="v25" value="ETAP: IP V; switch no gestionado sin IP" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="740" y="514" width="380" height="86" />
+        </mxCell>
+        <mxCell id="v26" value="No necesarios en topología dibujada; no cerrar anillo." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1120" y="514" width="640" height="86" />
+        </mxCell>
+        <mxCell id="v27" value="S · S7-300" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="600" width="210" height="86" />
+        </mxCell>
+        <mxCell id="v28" value="CPU 314C-2 PN/DP&#10;6ES7314-6EH04-0AB0" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="250" y="600" width="490" height="86" />
+        </mxCell>
+        <mxCell id="v29" value="IP actual V; no participa en HART" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="740" y="600" width="380" height="86" />
+        </mxCell>
+        <mxCell id="v30" value="No confundir sus AI del panel con AI HART del ET200SP." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1120" y="600" width="640" height="86" />
+        </mxCell>
+        <mxCell id="v31" value="S · Red adicional" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="686" width="210" height="86" />
+        </mxCell>
+        <mxCell id="v32" value="SW1 XB005: 6GK5005-0BA00-1AB2&#10;SW2 X108: 6GK5108-0BA00-2AA3&#10;SW3 X208: 6GK5208-0BA10-2AA3" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="250" y="686" width="490" height="86" />
+        </mxCell>
+        <mxCell id="v33" value="XB005 / X108 sin IP de gestión&#10;SW3 IP actual V" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="740" y="686" width="380" height="86" />
+        </mxCell>
+        <mxCell id="v34" value="SW4 elegido para la estrella; no se presuponen enlaces entre switches." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1120" y="686" width="640" height="86" />
+        </mxCell>
+        <mxCell id="v35" value="S · HMI y radio" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="772" width="210" height="86" />
+        </mxCell>
+        <mxCell id="v36" value="TP1500; KTP700; W774 (rótulos foto)&#10;Referencias completas V" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="250" y="772" width="490" height="86" />
+        </mxCell>
+        <mxCell id="v37" value="IP actual V; sin enlace activo" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="740" y="772" width="380" height="86" />
+        </mxCell>
+        <mxCell id="v38" value="No requeridos por L6. Si se usa Wi-Fi, añadir AP y su IP real." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1120" y="772" width="640" height="86" />
+        </mxCell>
+        <mxCell id="v39" value="S · VFD y bomba" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="858" width="210" height="86" />
+        </mxCell>
+        <mxCell id="v40" value="SINAMICS G120 / P-20&#10;CU, PM, MLFB y motor: V" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="250" y="858" width="490" height="86" />
+        </mxCell>
+        <mxCell id="v41" value="IP actual V si CU con PN&#10;Control usado: DI0 y AI1" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="740" y="858" width="380" height="86" />
+        </mxCell>
+        <mxCell id="v42" value="No se presume mando PROFINET; guía HART usa señales cableadas." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1120" y="858" width="640" height="86" />
+        </mxCell>
+        <mxCell id="v43" value="CAMPO ROCKWELL DEL P&amp;ID&#10;Ruta activa: DV10, FV10, FT10 y T10; DV20 a T20 cerrada.&#10;Resto: FT11, FV11, DV30, TT10/20, PT10/11/20, HL20/LL20, PW10/20, P20 y VFD20.&#10;Todos sin IP en sus señales de campo. Modelos no identificados: V.&#10;Descargas y válvulas manuales siguen el P&amp;ID original." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EAF1F7;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="970" width="830" height="185" />
+        </mxCell>
+        <mxCell id="v44" value="CAMPO SIEMENS DEL P&amp;ID&#10;Ruta activa: T20, P20, EV12, FT11, T10 y EV30; LSL20 protege bomba.&#10;Resto: FT10, EV11, EV10, EV20, HV11/HV21, TT10/20, LT10/20, PT20, HL20/LL20 y PW10/20.&#10;“FIT11” del panel = “FT11” del P&amp;ID/L6. El P&amp;ID también rotula DV30 en retorno; verificar válvulas instaladas." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EAF1F7;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="910" y="970" width="840" height="185" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="p7" name="07 · Fuentes y decisiones técnicas">
+    <mxGraphModel dx="1800" dy="1250" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1250" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="v1" value="07 · Fuentes y decisiones técnicas&#10;Trazabilidad del dibujo | Arquitectura documental de estudio, con puntos de campo pendientes señalados explícitamente" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#18344B;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=23;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="25" width="1740" height="70" />
+        </mxCell>
+        <mxCell id="v2" value="UTEC | Redes Industriales | Arquitectura HART | 05-11-2026 | D = documentado · P = propuesto · V = verificar en equipo | Hoja 7" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EDF2F6;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=14;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="1195" width="1740" height="30" />
+        </mxCell>
+        <mxCell id="v3" value="Hallazgo" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#18344B;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="130" width="330" height="40" />
+        </mxCell>
+        <mxCell id="v4" value="Evidencia" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#18344B;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="370" y="130" width="680" height="40" />
+        </mxCell>
+        <mxCell id="v5" value="Tratamiento en este archivo" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#18344B;strokeColor=#BCCBD6;fontColor=#FFFFFF;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1050" y="130" width="710" height="40" />
+        </mxCell>
+        <mxCell id="v6" value="Canal Siemens contradictorio" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="170" width="330" height="82" />
+        </mxCell>
+        <mxCell id="v7" value="L6 pp. 16–17: AI2 / canal 2. Texto p. 21 y captura p. 17: canal 0. Fotos: cable cercano a AI0." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="370" y="170" width="680" height="82" />
+        </mxCell>
+        <mxCell id="v8" value="Se adopta slot 5 / CH2 por tablas; validar continuidad y mapeo. No declarar montaje real confirmado." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1050" y="170" width="710" height="82" />
+        </mxCell>
+        <mxCell id="v9" value="Módulos ET200 antiguos vs guía" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="252" width="330" height="82" />
+        </mxCell>
+        <mxCell id="v10" value="Planos: 6ES7134-6HB00-0DA1; L6 p. 15: 6ES7134-6TD00-0CA1 HART. AQ también cambia sufijo." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="370" y="252" width="680" height="82" />
+        </mxCell>
+        <mxCell id="v11" value="Se usa inventario L6 para HART. Comprobar referencia de placa y BaseUnit; no basta el rótulo “AI”." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1050" y="252" width="710" height="82" />
+        </mxCell>
+        <mxCell id="v12" value="Salida activa MAG6000" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="334" width="330" height="82" />
+        </mxCell>
+        <mxCell id="v13" value="Plano Siemens PDF p. 16: salida powered from transmitter, bornes 31/32; guía pide AI 2-wire HART." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="370" y="334" width="680" height="82" />
+        </mxCell>
+        <mxCell id="v14" value="Conexión a 4 hilos por Hn+/Hn− según manual Siemens pp. 16–17. Verificar adaptación del panel." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1050" y="334" width="710" height="82" />
+        </mxCell>
+        <mxCell id="v15" value="P&amp;ID repetido en L6" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="416" width="330" height="82" />
+        </mxCell>
+        <mxCell id="v16" value="L6 p. 14 reproduce esquema Rockwell. P&amp;ID Siemens independiente indica EV12 / FT11 / retorno EV30." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="370" y="416" width="680" height="82" />
+        </mxCell>
+        <mxCell id="v17" value="Ruta Siemens basada en su P&amp;ID independiente y texto L6 pp. 19–21." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1050" y="416" width="710" height="82" />
+        </mxCell>
+        <mxCell id="v18" value="No hay identificación completa del FT10" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="498" width="330" height="82" />
+        </mxCell>
+        <mxCell id="v19" value="L6 identifica Endress+Hauser y bornes HART; L7 identifica Promag 53P para otro circuito PROFIBUS." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="370" y="498" width="680" height="82" />
+        </mxCell>
+        <mxCell id="v20" value="No se traslada el modelo 53P al FT10 sin placa. Modelo exacto, número de pedido y serie: pendientes." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1050" y="498" width="710" height="82" />
+        </mxCell>
+        <mxCell id="v21" value="Fotos y guía difieren en mandos" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="580" width="330" height="82" />
+        </mxCell>
+        <mxCell id="v22" value="Foto Rockwell usa salida ControlLogix; L6 pp. 9–12 manda FV10 desde FLEX AO0." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="370" y="580" width="680" height="82" />
+        </mxCell>
+        <mxCell id="v23" value="Se sigue L6: I8/C8 → FV10. No se unen dos salidas analógicas sobre una válvula." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1050" y="580" width="710" height="82" />
+        </mxCell>
+        <mxCell id="v24" value="DQ S7-1500 diferente" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="662" width="330" height="82" />
+        </mxCell>
+        <mxCell id="v25" value="L6 p. 15: 6ES7522-1BL01-0AB0 HF. Planos: 6ES7522-1BL00-0AB0 ST." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="370" y="662" width="680" height="82" />
+        </mxCell>
+        <mxCell id="v26" value="Se indica referencia L6; módulo inactivo para esta práctica. Confirmar revisión física." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=16;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="1050" y="662" width="710" height="82" />
+        </mxCell>
+        <mxCell id="v27" value="FUENTES LOCALES&#10;L6_HART.pdf: pp. 4–12 Rockwell; 13–22 Siemens.&#10;L1_Reconocimiento de componentes.pdf: inventario ControlLogix, FLEX, PLC auxiliares y HMI.&#10;Planos Modulo ROCKWELL.pdf: hojas 12, 21, 50–53; conexiones del FT10, FV10 y bananas.&#10;Planos Modulo SIEMENS.pdf: PDF pp. 4, 14, 16, 25, 49, 57; CPU, red, FIT11, EV12 y panel.&#10;P&amp;ID_ROCKWELL.pdf / P&amp;ID_SIEMENS.pdf: rutas hidráulicas.&#10;L4_OPC.pdf: pp. 8 y 29, IP de acceso.&#10;L7_Profibus.pdf y guía Ethernet: direcciones de referencia.&#10;Fotos 1–6: rótulos de panel; foto 7: concepto; foto 8: estilo de red.&#10;L3 y ModbusTCP: contexto, no determinan el lazo HART." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#F0F5F8;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="40" y="770" width="830" height="385" />
+        </mxCell>
+        <mxCell id="v28" value="VERIFICACIÓN PENDIENTE EN TABLERO&#10;1. Leer IP, máscara, MAC y nombre PROFINET reales; resolver duplicados.&#10;2. Confirmar placas de CPU, módulos HART, sensor y actuadores.&#10;3. Verificar continuidad banana ↔ borne, polaridad y tipo activo/pasivo.&#10;4. Confirmar CH2 vs CH0; registrar %IW/%QW/%ID reales en TIA.&#10;5. Probar lectura analógica + PV/SV + calidad HART y protección LSL20.&#10;6. Comprobar recorrido hidráulico y retorno antes de accionar la bomba." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFF5E4;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="910" y="770" width="840" height="230" />
+        </mxCell>
+        <mxCell id="v29" value="REFERENCIA DEL FABRICANTE&#10;Siemens · AI 4xI 2-wire 4…20mA HART&#10;Manual A5E35098013-AB, 08/2017, pp. 16–17.&#10;Enlace del manual incluido en esta celda (Editar enlace)." style="rounded=0;whiteSpace=wrap;html=0;fillColor=#EAF5ED;strokeColor=#BCCBD6;fontColor=#18344B;fontSize=17;fontFamily=Arial;align=center;verticalAlign=middle;spacing=9;fontStyle=0;" vertex="1" parent="1" link="https://cache.industry.siemens.com/dl/files/608/109750608/att_930566/v1/103904479371_en-US.pdf?download=true">
+          <mxGeometry as="geometry" x="910" y="1020" width="840" height="135" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

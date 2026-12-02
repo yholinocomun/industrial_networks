@@ -133,71 +133,12 @@ La presentación señala explícitamente el análisis de:
 
 Las características, ventajas, limitaciones y relaciones entre estas arquitecturas serán desarrolladas en el documento principal de la clase únicamente hasta el nivel que permita justificar el material oficial.
 
-## Clases
+## Material de la semana
 
-* [`clases/clase\\\_01.md`](./clases/clase_01.md) — Desarrollo académico de **Fundamentos de comunicaciones industriales**.
-
-> Estado actual: la presentación oficial ha sido identificada y revisada. No se dispone todavía, entre los materiales asociados inequívocamente a Semana 1, de una transcripción completa de la explicación oral del profesor.
-
-## Material
-
-### Material principal
-
-* `slides/Sem1\\\_Fundamentos de comunicaciones industriales.pdf`
-
-  * Presentación oficial de la sesión.
-  * 26 diapositivas.
-  * Tema principal: fundamentos de comunicaciones industriales.
-
-### Material de referencia del curso
-
-* `00\\\_curso/silabo/SILABO\\\_EL4301\\\_2026-2.pdf`
-
-  * Define los resultados de aprendizaje y el alcance general del curso.
-  * El bloque 6.1 corresponde a **Fundamentos de comunicaciones industriales**.
-
-### Fuentes todavía necesarias para completar la reconstrucción oral
-
-* transcripción completa de la clase correspondiente a Semana 1, si existe;
-* notas adicionales o ejemplos desarrollados oralmente que no estén contenidos en las diapositivas.
-
-## Ejercicios
-
-Los ejercicios y actividades correspondientes a esta semana se organizarán en:
-
-* [`ejercicios/ejercicios.md`](./ejercicios/ejercicios.md)
-
-Dado el carácter conceptual del material identificado hasta ahora, los ejercicios podrán concentrarse en:
-
-* clasificación de conceptos;
-* interpretación de situaciones industriales;
-* comparación entre alternativas;
-* identificación de niveles de automatización;
-* análisis de arquitecturas;
-* justificación de decisiones.
-
-No se incorporarán ejercicios numéricos si las fuentes de la semana no presentan métodos de cálculo que los sustenten.
-
-## Repaso
-
-Para consolidar la semana se utilizarán:
-
-* [`repaso/resumen.md`](./repaso/resumen.md) — repaso de 5–10 minutos;
-* [`repaso/preguntas.md`](./repaso/preguntas.md) — preguntas de active recall organizadas por nivel.
-
-La secuencia de estudio recomendada dentro del repositorio es:
-
-```text
-clases/clase\\\_01.md
-        ↓
-repaso/resumen.md
-        ↓
-ejercicios/ejercicios.md
-        ↓
-repaso/preguntas.md
-        ↓
-autoevaluación
-```
+- [Presentación de fundamentos de comunicaciones industriales](<slides/Sem1_Fundamentos de comunicaciones industriales.pdf>)
+- [Lección de fundamentos y ejemplo resuelto](../../03_estudio/parcial/ruta_semanas_01_07/01_fundamentos.md)
+- [Cuaderno de práctica para el parcial](../../03_estudio/parcial/ruta_semanas_01_07/09_practica.md)
+- [Sílabo del curso](../../00_curso/silabo/SILABO_EL4301_2026-2.pdf)
 
 ## Conexión con otras semanas
 
@@ -244,13 +185,3 @@ Interfaces y medios
     ↓
 Organización de los nodos y arquitectura de red
 ```
-
-## Estado de estudio
-
-* \[x] Material oficial de Semana 1 revisado
-* \[ ] Transcripción completa de la clase procesada
-* \[ ] Documento principal `clases/clase\\\_01.md` completado
-* \[ ] Ejercicios dominados
-* \[ ] Preguntas de repaso completadas
-* \[ ] Repaso final realizado
-

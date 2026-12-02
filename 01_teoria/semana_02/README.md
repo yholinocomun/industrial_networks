@@ -4,7 +4,7 @@ Esta semana desarrolla, a partir de la explicación oral del profesor, un proble
 
 > \*\*¿Cómo seleccionar y comprobar técnicamente el medio físico, los conectores y los transceptores de un enlace Ethernet industrial cuando existen restricciones reales de distancia, ambiente, instalación y confiabilidad?\*\*
 
-El sílabo ubica esta etapa dentro de **6.2 Interfaces de comunicación industrial**. Sin embargo, al momento de construir estos apuntes todavía no se dispone de una PPT específica de Semana 2. Por ello, el contenido desarrollado aquí se basa principalmente en la **transcripción secuencial de la clase**, y no se incorporan como “vistos en clase” temas que aparecen únicamente en el sílabo.
+El sílabo ubica esta etapa dentro de **6.2 Interfaces de comunicación industrial**. Los apuntes recogen principalmente la transcripción de la clase. La presentación de la semana se enlaza en la sección de material.
 
 \[Clase, sección: conectores y selección del medio]  
 \[Sílabo, sección 6.2]
@@ -377,26 +377,9 @@ $$
 
 ## Material
 
-### Disponible
-
-* `00\_curso/silabo/SILABO\_EL4301\_2026-2.pdf`
-* transcripción secuencial de la clase proporcionada en el chat.
-
-### Aún no disponible
-
-* PPT específica de Semana 2.
-
-> Este punto no queda suficientemente desarrollado en el material disponible.
-
-Cuando el profesor publique la PPT, deberá utilizarse para:
-
-1. confirmar el orden oficial de temas;
-2. validar modelos exactos de switches/SFP;
-3. comprobar la tabla original de transceptores;
-4. confirmar el número exacto de conexiones LC del diagrama;
-5. sustituir valores inferidos por datos directos de las fichas mostradas.
-
-\---
+- [Presentación de interfaces de comunicación industrial](<slides/Sem2_Interfaces_de_comunicación_industrial.pdf>)
+- [Sílabo del curso](../../00_curso/silabo/SILABO_EL4301_2026-2.pdf)
+- [Apuntes de la explicación oral](clases/clase_01.md)
 
 ## Ejercicios
 
@@ -477,7 +460,7 @@ Semana 3: estructura completa de la red
 * \[x] Conceptos principales ordenados
 * \[x] Cálculos del ejercicio reconstruidos
 * \[x] Ambigüedades técnicas identificadas
-* \[ ] PPT de Semana 2 incorporada
+* \[x] PPT de Semana 2 incorporada
 * \[ ] Ejercicios dominados
 * \[ ] Preguntas de repaso completadas
 * \[ ] Repaso final realizado

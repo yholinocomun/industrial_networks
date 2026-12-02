@@ -14,14 +14,14 @@ Consulta el [inventario original completo](inventario_original.csv) para rutas, 
 
 | ID usado en las lecciones | Documento canónico | Páginas | Contenido utilizado |
 |---|---|---:|---|
-| Sem1 | [Fundamentos de comunicaciones industriales](</home/yholi/r_industrial/industrial_networks/01_teoria/semana_01/slides/Sem1_Fundamentos de comunicaciones industriales.pdf>) | 26 | Función industrial, roles, tráfico, arquitecturas, OT/IT y jerarquía funcional |
-| Sem2 | [Interfaces de comunicación industrial](</home/yholi/r_industrial/industrial_networks/01_teoria/semana_02/Sem2_Interfaces_de_comunicación_industrial.pdf>) | 67 | Analógicas, RS-232/485, polling, cobre, fibra, potencia y propagación |
-| Sem3 | [Topologías y modelo CIM](</home/yholi/r_industrial/industrial_networks/01_teoria/semana_03/Sem3_Topologías de red y modelo CIM.pdf>) | 31 | Física/lógica, estructuras, redundancia, CIM |
-| Sem4 | [Protocolos y OSI](</home/yholi/r_industrial/industrial_networks/01_teoria/semana_04/Sem4_Protocolos de comunicación y el modelo OSI.pdf>) | 21 | Capas, pilas y panorama de familias de protocolos |
-| Sem5 | [Modbus RTU](</home/yholi/r_industrial/industrial_networks/01_teoria/semana_05/slides/Sem5_Modbus RTU.pdf>) | 42 | Objetos, función, offset, trama, CRC, excepciones y mapas reales |
-| Sem6 | [PROFIBUS](</home/yholi/r_industrial/industrial_networks/01_teoria/semana_06/slides/Sem6_Buses de campo - Profibus.pdf>) | 48 | DP, estaciones, segmentos, FDL, FC, SAP, calidad y PA |
-| Sem7 AS-i | [AS-i](</home/yholi/r_industrial/industrial_networks/01_teoria/semana_07/slides/Sem7_Buses de campo - Protocolo AS-i.pdf>) | 29 | Sensores/actuadores, cable, perfiles, direcciones, extensiones, telegramas y diagnóstico |
-| Sem7 H1 | [FOUNDATION Fieldbus H1](</home/yholi/r_industrial/industrial_networks/01_teoria/semana_07/slides/Sem7_Buses de campo - Foundation Fieldbus H1.pdf>) | 19 | Alimentación, segmentos, LAS, comunicación, bloques y dimensionamiento |
+| Sem1 | [Fundamentos de comunicaciones industriales](<../../../01_teoria/semana_01/slides/Sem1_Fundamentos de comunicaciones industriales.pdf>) | 26 | Función industrial, roles, tráfico, arquitecturas, OT/IT y jerarquía funcional |
+| Sem2 | [Interfaces de comunicación industrial](<../../../01_teoria/semana_02/slides/Sem2_Interfaces_de_comunicación_industrial.pdf>) | 67 | Analógicas, RS-232/485, polling, cobre, fibra, potencia y propagación |
+| Sem3 | [Topologías y modelo CIM](<../../../01_teoria/semana_03/slides/Sem3_Topologías de red y modelo CIM.pdf>) | 31 | Física/lógica, estructuras, redundancia, CIM |
+| Sem4 | [Protocolos y OSI](<../../../01_teoria/semana_04/slides/Sem4_Protocolos de comunicación y el modelo OSI.pdf>) | 21 | Capas, pilas y panorama de familias de protocolos |
+| Sem5 | [Modbus RTU](<../../../01_teoria/semana_05/slides/Sem5_Modbus RTU.pdf>) | 42 | Objetos, función, offset, trama, CRC, excepciones y mapas reales |
+| Sem6 | [PROFIBUS](<../../../01_teoria/semana_06/slides/Sem6_Buses de campo - Profibus.pdf>) | 48 | DP, estaciones, segmentos, FDL, FC, SAP, calidad y PA |
+| Sem7 AS-i | [AS-i](<../../../01_teoria/semana_07/slides/Sem7_Buses de campo - Protocolo AS-i.pdf>) | 29 | Sensores/actuadores, cable, perfiles, direcciones, extensiones, telegramas y diagnóstico |
+| Sem7 H1 | [FOUNDATION Fieldbus H1](<../../../01_teoria/semana_07/slides/Sem7_Buses de campo - Foundation Fieldbus H1.pdf>) | 19 | Alimentación, segmentos, LAS, comunicación, bloques y dimensionamiento |
 
 Las ocho presentaciones suman 283 páginas. Sem2, Sem3 y Sem4 también están copiadas en `semana_01/slides`; Sem5 también está en `semana_04/slides`. Se asignó la semana por título y contenido, no por la ubicación de esas copias. No se eliminaron ni movieron los originales.
 
@@ -29,11 +29,11 @@ Las ocho presentaciones suman 283 páginas. Sem2, Sem3 y Sem4 también están co
 
 | Archivo | Páginas | Análisis y uso |
 |---|---:|---|
-| [Sesión 3](</home/yholi/r_industrial/industrial_networks/03_estudio/parcial/Sesion 3.pdf>) | 25 | Refuerza Sem6: cargas/segmentos, SD1/SD2, FC, SAP, status y ejemplos de caudal/totalizado |
-| [Sesión 4](</home/yholi/r_industrial/industrial_networks/03_estudio/parcial/Sesion 4.pdf>) | 5 | Caso PROFIBUS de dos variables, desarrollado en lección 6 |
-| [Preguntas Profibus](</home/yholi/r_industrial/industrial_networks/03_estudio/parcial/Preguntas Profibus.pdf>) | 9 | Preguntas 23–45; claves razonadas y errata en pregunta 44 |
-| [Preguntas Asi](</home/yholi/r_industrial/industrial_networks/03_estudio/parcial/Preguntas Asi.pdf>) | 7 | Preguntas 1–22; claves contextualizadas a AS-i de las diapositivas |
-| [Parcial 2026-1](</home/yholi/r_industrial/industrial_networks/03_estudio/parcial/EL4301 - Examen parcial - 2026-1.pdf>) | 4 | Mezcla contenido actual con detalles de PROFINET/EtherNet/IP posteriores; filtrado en lección 8 |
+| [Sesión 3](<../../../03_estudio/sesiones/Sesion 3.pdf>) | 25 | Refuerza Sem6: cargas/segmentos, SD1/SD2, FC, SAP, status y ejemplos de caudal/totalizado |
+| [Sesión 4](<../../../03_estudio/sesiones/Sesion 4.pdf>) | 5 | Caso PROFIBUS de dos variables, desarrollado en lección 6 |
+| [Preguntas Profibus](<../../../03_estudio/bancos_de_preguntas/Preguntas Profibus.pdf>) | 9 | Preguntas 23–45; claves razonadas y errata en pregunta 44 |
+| [Preguntas Asi](<../../../03_estudio/bancos_de_preguntas/Preguntas Asi.pdf>) | 7 | Preguntas 1–22; claves contextualizadas a AS-i de las diapositivas |
+| [Parcial 2026-1](<../../../04_evaluaciones/2026-1/EL4301 - Examen parcial - 2026-1.pdf>) | 4 | Mezcla contenido actual con detalles de PROFINET/EtherNet/IP posteriores; filtrado en lección 8 |
 
 Estos cinco documentos suman 50 páginas: total sin duplicados **333 páginas**. El caso de PROFIBUS rotulado como «parcial 2026-1» en Sesión 4 no aparece en el PDF de cuatro páginas con ese nombre. Se mantuvieron como fuentes distintas.
 
